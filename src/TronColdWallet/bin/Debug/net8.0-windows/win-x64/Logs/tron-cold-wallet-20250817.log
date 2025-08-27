@@ -1,0 +1,35 @@
+2025-08-17 23:55:49.803 +01:00 [INF] Logging configured successfully
+2025-08-17 23:55:49.968 +01:00 [INF] Host built successfully
+2025-08-17 23:55:49.993 +01:00 [INF] Host started successfully
+2025-08-17 23:55:50.010 +01:00 [INF] Initializing main window
+2025-08-17 23:55:50.017 +01:00 [INF] Navigating to dashboard
+2025-08-17 23:55:50.217 +01:00 [INF] Successfully navigated to dashboard
+2025-08-17 23:55:50.217 +01:00 [INF] Main window initialized successfully
+2025-08-17 23:55:50.238 +01:00 [INF] MainWindow service resolved successfully
+2025-08-17 23:55:50.548 +01:00 [INF] MainWindow shown successfully
+2025-08-17 23:56:14.286 +01:00 [INF] Wallet unlocked successfully
+2025-08-17 23:56:20.109 +01:00 [INF] Navigating to transactions
+2025-08-17 23:56:20.120 +01:00 [INF] Loaded 0 transactions
+2025-08-17 23:56:20.160 +01:00 [INF] Successfully navigated to transactions
+2025-08-17 23:56:20.266 +01:00 [INF] TransactionView Loaded
+2025-08-17 23:56:46.350 +01:00 [INF] Navigating to wallet management
+2025-08-17 23:56:46.363 +01:00 [INF] Successfully navigated to wallet management
+2025-08-17 23:56:46.379 +01:00 [INF] TransactionView Unloaded
+2025-08-17 23:56:53.077 +01:00 [INF] Navigating to wallet management
+2025-08-17 23:56:53.083 +01:00 [INF] Successfully navigated to wallet management
+2025-08-17 23:56:54.446 +01:00 [INF] Navigating to transactions
+2025-08-17 23:56:54.448 +01:00 [INF] Loaded 0 transactions
+2025-08-17 23:56:54.454 +01:00 [INF] Successfully navigated to transactions
+2025-08-17 23:56:54.481 +01:00 [INF] TransactionView Loaded
+2025-08-17 23:56:55.489 +01:00 [INF] Navigating to security
+2025-08-17 23:56:55.502 +01:00 [INF] Successfully navigated to security
+2025-08-17 23:56:55.523 +01:00 [INF] TransactionView Unloaded
+2025-08-17 23:57:08.130 +01:00 [INF] Navigating to dashboard
+2025-08-17 23:57:08.135 +01:00 [INF] Successfully navigated to dashboard
+2025-08-17 23:57:35.128 +01:00 [INF] Navigating to transactions
+2025-08-17 23:57:35.129 +01:00 [INF] Loaded 0 transactions
+2025-08-17 23:57:35.135 +01:00 [INF] Successfully navigated to transactions
+2025-08-17 23:57:35.162 +01:00 [INF] TransactionView Loaded
+2025-08-17 23:58:06.245 +01:00 [INF] Navigating to dashboard
+2025-08-17 23:58:06.251 +01:00 [INF] Successfully navigated to dashboard
+2025-08-17 23:58:06.263 +01:00 [INF] TransactionView Unloaded

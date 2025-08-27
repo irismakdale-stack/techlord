@@ -1,0 +1,6 @@
+C:\Users\user\Desktop\cd\cold-wallet\tests\TronColdWallet.Tests\bin\Release\net8.0-windows\CoverletSourceRootsMapping_TronColdWallet.Tests
+C:\Users\user\Desktop\cd\cold-wallet\tests\TronColdWallet.Tests\obj\Release\net8.0-windows\TronColdWallet.Tests.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\cd\cold-wallet\tests\TronColdWallet.Tests\obj\Release\net8.0-windows\TronColdWallet.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\cd\cold-wallet\tests\TronColdWallet.Tests\obj\Release\net8.0-windows\TronColdWallet.Tests.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\cd\cold-wallet\tests\TronColdWallet.Tests\obj\Release\net8.0-windows\TronColdWallet.Tests.AssemblyInfo.cs
+C:\Users\user\Desktop\cd\cold-wallet\tests\TronColdWallet.Tests\obj\Release\net8.0-windows\TronColdWallet.Tests.csproj.CoreCompileInputs.cache

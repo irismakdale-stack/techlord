@@ -1,0 +1,25 @@
+2025-08-12 13:25:23.681 +01:00 [INF] Logging configured successfully
+2025-08-12 13:25:23.784 +01:00 [INF] Host built successfully
+2025-08-12 13:25:23.799 +01:00 [INF] Host started successfully
+2025-08-12 13:25:23.810 +01:00 [INF] Initializing main window
+2025-08-12 13:25:23.815 +01:00 [INF] Navigating to dashboard
+2025-08-12 13:25:23.998 +01:00 [INF] Successfully navigated to dashboard
+2025-08-12 13:25:23.998 +01:00 [INF] Main window initialized successfully
+2025-08-12 13:25:24.019 +01:00 [INF] MainWindow service resolved successfully
+2025-08-12 13:25:24.271 +01:00 [INF] MainWindow shown successfully
+2025-08-12 13:26:59.189 +01:00 [INF] Navigating to transactions
+2025-08-12 13:26:59.249 +01:00 [INF] Loaded 0 transactions
+2025-08-12 13:26:59.271 +01:00 [INF] Successfully navigated to transactions
+2025-08-12 13:33:42.003 +01:00 [INF] Logging configured successfully
+2025-08-12 13:33:42.219 +01:00 [INF] Host built successfully
+2025-08-12 13:33:42.233 +01:00 [INF] Host started successfully
+2025-08-12 13:33:42.243 +01:00 [INF] Initializing main window
+2025-08-12 13:33:42.332 +01:00 [INF] Navigating to dashboard
+2025-08-12 13:33:42.466 +01:00 [INF] Successfully navigated to dashboard
+2025-08-12 13:33:42.466 +01:00 [INF] Main window initialized successfully
+2025-08-12 13:33:42.478 +01:00 [INF] MainWindow service resolved successfully
+2025-08-12 13:33:42.672 +01:00 [INF] MainWindow shown successfully
+2025-08-12 13:34:13.150 +01:00 [INF] Wallet unlocked successfully
+2025-08-12 13:34:21.121 +01:00 [INF] Navigating to transactions
+2025-08-12 13:34:21.130 +01:00 [INF] Loaded 0 transactions
+2025-08-12 13:34:21.157 +01:00 [INF] Successfully navigated to transactions

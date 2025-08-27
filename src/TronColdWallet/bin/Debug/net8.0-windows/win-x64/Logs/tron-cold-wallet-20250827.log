@@ -1,0 +1,42 @@
+2025-08-27 16:30:47.195 +01:00 [INF] Logging configured successfully
+2025-08-27 16:30:47.424 +01:00 [INF] Host built successfully
+2025-08-27 16:30:47.449 +01:00 [INF] Host started successfully
+2025-08-27 16:30:47.468 +01:00 [INF] Initializing main window
+2025-08-27 16:30:47.476 +01:00 [INF] Navigating to dashboard
+2025-08-27 16:30:47.704 +01:00 [INF] Successfully navigated to dashboard
+2025-08-27 16:30:47.704 +01:00 [INF] Main window initialized successfully
+2025-08-27 16:30:47.724 +01:00 [INF] MainWindow service resolved successfully
+2025-08-27 16:30:48.037 +01:00 [INF] MainWindow shown successfully
+2025-08-27 20:13:21.338 +01:00 [INF] Logging configured successfully
+2025-08-27 20:13:21.441 +01:00 [INF] Host built successfully
+2025-08-27 20:13:21.456 +01:00 [INF] Host started successfully
+2025-08-27 20:13:21.466 +01:00 [INF] Initializing main window
+2025-08-27 20:13:21.471 +01:00 [INF] Navigating to dashboard
+2025-08-27 20:13:21.597 +01:00 [INF] Successfully navigated to dashboard
+2025-08-27 20:13:21.597 +01:00 [INF] Main window initialized successfully
+2025-08-27 20:13:21.609 +01:00 [INF] MainWindow service resolved successfully
+2025-08-27 20:13:21.787 +01:00 [INF] MainWindow shown successfully
+2025-08-27 20:13:46.428 +01:00 [INF] Wallet unlocked successfully
+2025-08-27 20:13:53.821 +01:00 [INF] Navigating to transactions
+2025-08-27 20:13:53.851 +01:00 [INF] Loaded 7 transactions
+2025-08-27 20:13:53.857 +01:00 [INF] Successfully navigated to transactions
+2025-08-27 20:13:53.954 +01:00 [INF] TransactionView Loaded
+2025-08-27 20:14:21.276 +01:00 [INF] Creating "TRX" transaction for 0.5
+2025-08-27 20:14:21.279 +01:00 [INF] Creating TRX transaction to TLqhZWWPtBKGNhMJgHAq8rASEj7e14DsGU for 0.5 TRX
+2025-08-27 20:14:21.284 +01:00 [INF] Creating TRX transaction from TDCGvypU1eM8PWurwLoYnpKfTTAkFVnqZH to TLqhZWWPtBKGNhMJgHAq8rASEj7e14DsGU for 0.5 TRX
+2025-08-27 20:14:21.288 +01:00 [INF] TRX transaction created successfully. Amount: 500000 SUN
+2025-08-27 20:14:21.307 +01:00 [INF] TRX transaction created successfully: 4dc23591d20285c352aec064e257ee68
+2025-08-27 20:14:21.330 +01:00 [INF] Loaded 8 transactions
+2025-08-27 20:14:29.457 +01:00 [INF] Signing transaction
+2025-08-27 20:14:29.457 +01:00 [INF] Signing transaction for address TDCGvypU1eM8PWurwLoYnpKfTTAkFVnqZH
+2025-08-27 20:14:29.823 +01:00 [INF] Transaction signed successfully
+2025-08-27 20:14:29.832 +01:00 [INF] Transaction signed successfully
+2025-08-27 20:14:29.849 +01:00 [INF] Loaded 8 transactions
+2025-08-27 20:14:35.531 +01:00 [INF] Exporting transaction for broadcasting
+2025-08-27 20:14:35.538 +01:00 [INF] Transaction exported to file: C:\Users\user\Documents\transaction-4dc23591.json
+2025-08-27 20:14:35.538 +01:00 [INF] Transaction exported successfully
+2025-08-27 20:14:35.538 +01:00 [INF] Transaction exported successfully
+2025-08-27 20:18:42.864 +01:00 [INF] Exporting transaction for broadcasting
+2025-08-27 20:18:42.869 +01:00 [INF] Transaction exported to file: C:\Users\user\Documents\transaction-4dc23591.json
+2025-08-27 20:18:42.869 +01:00 [INF] Transaction exported successfully
+2025-08-27 20:18:42.869 +01:00 [INF] Transaction exported successfully

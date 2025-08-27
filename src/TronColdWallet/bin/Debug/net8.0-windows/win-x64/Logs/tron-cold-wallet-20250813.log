@@ -1,0 +1,14 @@
+2025-08-13 11:34:12.724 +01:00 [INF] Logging configured successfully
+2025-08-13 11:34:12.999 +01:00 [INF] Host built successfully
+2025-08-13 11:34:13.016 +01:00 [INF] Host started successfully
+2025-08-13 11:34:13.034 +01:00 [INF] Initializing main window
+2025-08-13 11:34:13.137 +01:00 [INF] Navigating to dashboard
+2025-08-13 11:34:13.357 +01:00 [INF] Successfully navigated to dashboard
+2025-08-13 11:34:13.357 +01:00 [INF] Main window initialized successfully
+2025-08-13 11:34:13.372 +01:00 [INF] MainWindow service resolved successfully
+2025-08-13 11:34:13.688 +01:00 [INF] MainWindow shown successfully
+2025-08-13 11:34:33.635 +01:00 [INF] Wallet unlocked successfully
+2025-08-13 11:34:38.324 +01:00 [INF] Navigating to transactions
+2025-08-13 11:34:38.384 +01:00 [INF] Loaded 0 transactions
+2025-08-13 11:34:38.430 +01:00 [INF] Successfully navigated to transactions
+2025-08-13 11:34:38.508 +01:00 [INF] TransactionView Loaded

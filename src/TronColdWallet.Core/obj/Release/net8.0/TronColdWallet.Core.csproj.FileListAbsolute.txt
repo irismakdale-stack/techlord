@@ -1,0 +1,15 @@
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\bin\Release\net8.0\TronColdWallet.Core.deps.json
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\bin\Release\net8.0\TronColdWallet.Core.dll
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\bin\Release\net8.0\TronColdWallet.Core.pdb
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\bin\Release\net8.0\TronColdWallet.Crypto.dll
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\bin\Release\net8.0\TronColdWallet.Crypto.pdb
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\obj\Release\net8.0\TronColdWallet.Core.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\obj\Release\net8.0\TronColdWallet.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\obj\Release\net8.0\TronColdWallet.Core.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\obj\Release\net8.0\TronColdWallet.Core.AssemblyInfo.cs
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\obj\Release\net8.0\TronColdWallet.Core.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\obj\Release\net8.0\TronCold.ED2EC037.Up2Date
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\obj\Release\net8.0\TronColdWallet.Core.dll
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\obj\Release\net8.0\refint\TronColdWallet.Core.dll
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\obj\Release\net8.0\TronColdWallet.Core.pdb
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\obj\Release\net8.0\ref\TronColdWallet.Core.dll

@@ -1,0 +1,244 @@
+2025-08-20 12:15:32.967 +01:00 [INF] Logging configured successfully
+2025-08-20 12:15:33.075 +01:00 [INF] Host built successfully
+2025-08-20 12:15:33.091 +01:00 [INF] Host started successfully
+2025-08-20 12:15:33.104 +01:00 [INF] Initializing main window
+2025-08-20 12:15:33.107 +01:00 [INF] Created data directory: C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet\bin\Release\net8.0-windows\win-x64\Data
+2025-08-20 12:15:33.109 +01:00 [INF] Navigating to wallet management
+2025-08-20 12:15:33.254 +01:00 [INF] Successfully navigated to wallet management
+2025-08-20 12:15:33.254 +01:00 [INF] Main window initialized successfully
+2025-08-20 12:15:33.265 +01:00 [INF] MainWindow service resolved successfully
+2025-08-20 12:15:33.463 +01:00 [INF] MainWindow shown successfully
+2025-08-20 12:15:47.575 +01:00 [INF] Application state refreshed
+2025-08-20 12:23:51.030 +01:00 [INF] Logging configured successfully
+2025-08-20 12:23:51.125 +01:00 [INF] Host built successfully
+2025-08-20 12:23:51.139 +01:00 [INF] Host started successfully
+2025-08-20 12:23:51.148 +01:00 [INF] Initializing main window
+2025-08-20 12:23:51.151 +01:00 [INF] Navigating to wallet management
+2025-08-20 12:23:51.271 +01:00 [INF] Successfully navigated to wallet management
+2025-08-20 12:23:51.271 +01:00 [INF] Main window initialized successfully
+2025-08-20 12:23:51.282 +01:00 [INF] MainWindow service resolved successfully
+2025-08-20 12:23:51.436 +01:00 [INF] MainWindow shown successfully
+2025-08-20 12:24:24.667 +01:00 [INF] Logging configured successfully
+2025-08-20 12:24:24.767 +01:00 [INF] Host built successfully
+2025-08-20 12:24:24.782 +01:00 [INF] Host started successfully
+2025-08-20 12:24:24.792 +01:00 [INF] Initializing main window
+2025-08-20 12:24:24.796 +01:00 [INF] Navigating to wallet management
+2025-08-20 12:24:24.925 +01:00 [INF] Successfully navigated to wallet management
+2025-08-20 12:24:24.925 +01:00 [INF] Main window initialized successfully
+2025-08-20 12:24:24.937 +01:00 [INF] MainWindow service resolved successfully
+2025-08-20 12:24:25.095 +01:00 [INF] MainWindow shown successfully
+2025-08-20 12:24:52.128 +01:00 [INF] Application state refreshed
+2025-08-20 12:24:52.938 +01:00 [INF] Application state refreshed
+2025-08-20 12:24:53.145 +01:00 [INF] Application state refreshed
+2025-08-20 12:24:53.380 +01:00 [INF] Application state refreshed
+2025-08-20 12:24:53.588 +01:00 [INF] Application state refreshed
+2025-08-20 12:24:53.810 +01:00 [INF] Application state refreshed
+2025-08-20 12:24:54.038 +01:00 [INF] Application state refreshed
+2025-08-20 12:26:42.569 +01:00 [INF] Application state refreshed
+2025-08-20 12:26:45.415 +01:00 [INF] Application state refreshed
+2025-08-20 12:26:46.383 +01:00 [INF] Application state refreshed
+2025-08-20 12:26:46.600 +01:00 [INF] Application state refreshed
+2025-08-20 12:26:48.147 +01:00 [INF] Navigating to dashboard
+2025-08-20 12:26:48.157 +01:00 [INF] Successfully navigated to dashboard
+2025-08-20 12:26:56.884 +01:00 [INF] Logging configured successfully
+2025-08-20 12:26:56.994 +01:00 [INF] Host built successfully
+2025-08-20 12:26:57.010 +01:00 [INF] Host started successfully
+2025-08-20 12:26:57.019 +01:00 [INF] Initializing main window
+2025-08-20 12:26:57.024 +01:00 [INF] Navigating to dashboard
+2025-08-20 12:26:57.144 +01:00 [INF] Successfully navigated to dashboard
+2025-08-20 12:26:57.144 +01:00 [INF] Main window initialized successfully
+2025-08-20 12:26:57.157 +01:00 [INF] MainWindow service resolved successfully
+2025-08-20 12:26:57.325 +01:00 [INF] MainWindow shown successfully
+2025-08-20 12:27:36.291 +01:00 [INF] Navigating to transactions
+2025-08-20 12:27:36.297 +01:00 [INF] Loaded 0 transactions
+2025-08-20 12:27:36.312 +01:00 [INF] Successfully navigated to transactions
+2025-08-20 12:27:36.348 +01:00 [INF] TransactionView Loaded
+2025-08-20 12:28:05.750 +01:00 [INF] Creating "TRX" transaction for 1
+2025-08-20 12:28:09.969 +01:00 [WRN] Error dialog shown: Wallet Required - No wallet is currently unlocked. Please unlock a wallet first.
+2025-08-20 12:28:12.826 +01:00 [INF] Navigating to dashboard
+2025-08-20 12:28:12.830 +01:00 [INF] Successfully navigated to dashboard
+2025-08-20 12:28:12.843 +01:00 [INF] TransactionView Unloaded
+2025-08-20 12:28:23.699 +01:00 [INF] Wallet unlocked successfully
+2025-08-20 12:28:27.445 +01:00 [INF] Navigating to transactions
+2025-08-20 12:28:27.446 +01:00 [INF] Loaded 0 transactions
+2025-08-20 12:28:27.449 +01:00 [INF] Successfully navigated to transactions
+2025-08-20 12:28:27.469 +01:00 [INF] TransactionView Loaded
+2025-08-20 12:28:41.552 +01:00 [INF] Creating "TRX" transaction for 1
+2025-08-20 12:28:41.553 +01:00 [INF] Creating TRX transaction to TLqhZWWPtBKGNhMJgHAq8rASEj7e14DsGU for 1 TRX
+2025-08-20 12:28:41.557 +01:00 [INF] Creating TRX transaction from TDCGvypU1eM8PWurwLoYnpKfTTAkFVnqZH to TLqhZWWPtBKGNhMJgHAq8rASEj7e14DsGU for 1 TRX
+2025-08-20 12:28:41.560 +01:00 [INF] TRX transaction created successfully. Amount: 1000000 SUN
+2025-08-20 12:28:41.590 +01:00 [INF] TRX transaction created successfully: 1d9322a0d3886b34a31947ad17a8bac3
+2025-08-20 12:28:41.606 +01:00 [INF] Loaded 1 transactions
+2025-08-20 12:29:17.182 +01:00 [INF] Signing transaction
+2025-08-20 12:29:17.182 +01:00 [INF] Signing transaction for address TDCGvypU1eM8PWurwLoYnpKfTTAkFVnqZH
+2025-08-20 12:29:17.532 +01:00 [ERR] Failed to sign transaction
+System.InvalidOperationException: Failed to determine recovery ID
+   at TronColdWallet.Crypto.TronCryptography.SignWithRecovery(Byte[] messageHash, Key privateKey) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Crypto\TronCryptography.cs:line 188
+   at TronColdWallet.Core.Services.TronTransactionBuilder.SignTransaction(TronTransaction transaction, Byte[] privateKey) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\Services\TronTransactionBuilder.cs:line 115
+   at TronColdWallet.Core.Services.TransactionManager.SignTransaction(TronTransaction transaction, Byte[] privateKey) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\Services\TransactionManager.cs:line 166
+2025-08-20 12:29:17.553 +01:00 [ERR] Failed to sign transaction
+System.InvalidOperationException: Failed to determine recovery ID
+   at TronColdWallet.Crypto.TronCryptography.SignWithRecovery(Byte[] messageHash, Key privateKey) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Crypto\TronCryptography.cs:line 188
+   at TronColdWallet.Core.Services.TronTransactionBuilder.SignTransaction(TronTransaction transaction, Byte[] privateKey) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\Services\TronTransactionBuilder.cs:line 115
+   at TronColdWallet.Core.Services.TransactionManager.SignTransaction(TronTransaction transaction, Byte[] privateKey) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\Services\TransactionManager.cs:line 166
+   at TronColdWallet.Services.TransactionService.SignTransactionAsync(Wallet wallet, TronTransaction transaction) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet\Services\TransactionService.cs:line 133
+2025-08-20 12:29:17.554 +01:00 [ERR] Failed to sign transaction
+System.InvalidOperationException: Failed to determine recovery ID
+   at TronColdWallet.Crypto.TronCryptography.SignWithRecovery(Byte[] messageHash, Key privateKey) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Crypto\TronCryptography.cs:line 188
+   at TronColdWallet.Core.Services.TronTransactionBuilder.SignTransaction(TronTransaction transaction, Byte[] privateKey) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\Services\TronTransactionBuilder.cs:line 115
+   at TronColdWallet.Core.Services.TransactionManager.SignTransaction(TronTransaction transaction, Byte[] privateKey) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\Services\TransactionManager.cs:line 166
+   at TronColdWallet.Services.TransactionService.SignTransactionAsync(Wallet wallet, TronTransaction transaction) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet\Services\TransactionService.cs:line 133
+   at TronColdWallet.ViewModels.TransactionViewModel.SignTransaction() in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet\ViewModels\TransactionViewModel.cs:line 359
+2025-08-20 12:35:58.234 +01:00 [INF] Logging configured successfully
+2025-08-20 12:35:58.398 +01:00 [INF] Host built successfully
+2025-08-20 12:35:58.420 +01:00 [INF] Host started successfully
+2025-08-20 12:35:58.435 +01:00 [INF] Initializing main window
+2025-08-20 12:35:58.443 +01:00 [INF] Navigating to dashboard
+2025-08-20 12:35:58.635 +01:00 [INF] Successfully navigated to dashboard
+2025-08-20 12:35:58.636 +01:00 [INF] Main window initialized successfully
+2025-08-20 12:35:58.654 +01:00 [INF] MainWindow service resolved successfully
+2025-08-20 12:35:58.922 +01:00 [INF] MainWindow shown successfully
+2025-08-20 12:37:09.563 +01:00 [INF] Wallet unlocked successfully
+2025-08-20 12:37:12.233 +01:00 [INF] Navigating to transactions
+2025-08-20 12:37:12.278 +01:00 [INF] Successfully navigated to transactions
+2025-08-20 12:37:12.294 +01:00 [INF] Loaded 1 transactions
+2025-08-20 12:37:12.369 +01:00 [INF] TransactionView Loaded
+2025-08-20 12:37:24.335 +01:00 [INF] Loaded 1 transactions
+2025-08-20 12:37:41.656 +01:00 [INF] Creating "TRX" transaction for 1
+2025-08-20 12:37:41.660 +01:00 [INF] Creating TRX transaction to TLqhZWWPtBKGNhMJgHAq8rASEj7e14DsGU for 1 TRX
+2025-08-20 12:37:41.665 +01:00 [INF] Creating TRX transaction from TDCGvypU1eM8PWurwLoYnpKfTTAkFVnqZH to TLqhZWWPtBKGNhMJgHAq8rASEj7e14DsGU for 1 TRX
+2025-08-20 12:37:41.671 +01:00 [INF] TRX transaction created successfully. Amount: 1000000 SUN
+2025-08-20 12:37:41.698 +01:00 [INF] TRX transaction created successfully: 2901e621158fba8d7b9659558c30cd08
+2025-08-20 12:37:41.720 +01:00 [INF] Loaded 2 transactions
+2025-08-20 12:37:48.526 +01:00 [INF] Signing transaction
+2025-08-20 12:37:48.527 +01:00 [INF] Signing transaction for address TDCGvypU1eM8PWurwLoYnpKfTTAkFVnqZH
+2025-08-20 12:37:48.594 +01:00 [ERR] Failed to sign transaction
+System.InvalidOperationException: Failed to determine recovery ID
+   at TronColdWallet.Crypto.TronCryptography.SignWithRecovery(Byte[] messageHash, Key privateKey) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Crypto\TronCryptography.cs:line 184
+   at TronColdWallet.Core.Services.TronTransactionBuilder.SignTransaction(TronTransaction transaction, Byte[] privateKey) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\Services\TronTransactionBuilder.cs:line 115
+   at TronColdWallet.Core.Services.TransactionManager.SignTransaction(TronTransaction transaction, Byte[] privateKey) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\Services\TransactionManager.cs:line 166
+2025-08-20 12:37:48.613 +01:00 [ERR] Failed to sign transaction
+System.InvalidOperationException: Failed to determine recovery ID
+   at TronColdWallet.Crypto.TronCryptography.SignWithRecovery(Byte[] messageHash, Key privateKey) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Crypto\TronCryptography.cs:line 184
+   at TronColdWallet.Core.Services.TronTransactionBuilder.SignTransaction(TronTransaction transaction, Byte[] privateKey) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\Services\TronTransactionBuilder.cs:line 115
+   at TronColdWallet.Core.Services.TransactionManager.SignTransaction(TronTransaction transaction, Byte[] privateKey) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\Services\TransactionManager.cs:line 166
+   at TronColdWallet.Services.TransactionService.SignTransactionAsync(Wallet wallet, TronTransaction transaction) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet\Services\TransactionService.cs:line 133
+2025-08-20 12:37:48.615 +01:00 [ERR] Failed to sign transaction
+System.InvalidOperationException: Failed to determine recovery ID
+   at TronColdWallet.Crypto.TronCryptography.SignWithRecovery(Byte[] messageHash, Key privateKey) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Crypto\TronCryptography.cs:line 184
+   at TronColdWallet.Core.Services.TronTransactionBuilder.SignTransaction(TronTransaction transaction, Byte[] privateKey) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\Services\TronTransactionBuilder.cs:line 115
+   at TronColdWallet.Core.Services.TransactionManager.SignTransaction(TronTransaction transaction, Byte[] privateKey) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Core\Services\TransactionManager.cs:line 166
+   at TronColdWallet.Services.TransactionService.SignTransactionAsync(Wallet wallet, TronTransaction transaction) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet\Services\TransactionService.cs:line 133
+   at TronColdWallet.ViewModels.TransactionViewModel.SignTransaction() in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet\ViewModels\TransactionViewModel.cs:line 359
+2025-08-20 12:46:10.012 +01:00 [INF] Logging configured successfully
+2025-08-20 12:46:10.180 +01:00 [INF] Host built successfully
+2025-08-20 12:46:10.203 +01:00 [INF] Host started successfully
+2025-08-20 12:46:10.219 +01:00 [INF] Initializing main window
+2025-08-20 12:46:10.226 +01:00 [INF] Navigating to dashboard
+2025-08-20 12:46:10.425 +01:00 [INF] Successfully navigated to dashboard
+2025-08-20 12:46:10.425 +01:00 [INF] Main window initialized successfully
+2025-08-20 12:46:10.443 +01:00 [INF] MainWindow service resolved successfully
+2025-08-20 12:46:10.712 +01:00 [INF] MainWindow shown successfully
+2025-08-20 12:59:21.477 +01:00 [INF] Logging configured successfully
+2025-08-20 12:59:21.629 +01:00 [INF] Host built successfully
+2025-08-20 12:59:21.653 +01:00 [INF] Host started successfully
+2025-08-20 12:59:21.668 +01:00 [INF] Initializing main window
+2025-08-20 12:59:21.674 +01:00 [INF] Navigating to dashboard
+2025-08-20 12:59:21.857 +01:00 [INF] Successfully navigated to dashboard
+2025-08-20 12:59:21.857 +01:00 [INF] Main window initialized successfully
+2025-08-20 12:59:21.872 +01:00 [INF] MainWindow service resolved successfully
+2025-08-20 12:59:22.124 +01:00 [INF] MainWindow shown successfully
+2025-08-20 14:27:42.452 +01:00 [INF] Wallet unlocked successfully
+2025-08-20 14:27:45.819 +01:00 [INF] Navigating to transactions
+2025-08-20 14:27:45.866 +01:00 [INF] Successfully navigated to transactions
+2025-08-20 14:27:45.887 +01:00 [INF] Loaded 2 transactions
+2025-08-20 14:27:45.970 +01:00 [INF] TransactionView Loaded
+2025-08-20 14:30:38.637 +01:00 [INF] Creating "TRX" transaction for 1
+2025-08-20 14:30:38.640 +01:00 [INF] Creating TRX transaction to TLqhZWWPtBKGNhMJgHAq8rASEj7e14DsGU for 1 TRX
+2025-08-20 14:30:38.645 +01:00 [INF] Creating TRX transaction from TDCGvypU1eM8PWurwLoYnpKfTTAkFVnqZH to TLqhZWWPtBKGNhMJgHAq8rASEj7e14DsGU for 1 TRX
+2025-08-20 14:30:38.651 +01:00 [INF] TRX transaction created successfully. Amount: 1000000 SUN
+2025-08-20 14:30:38.681 +01:00 [INF] TRX transaction created successfully: 7aae9407512b46db20e1cbc6c58d85b0
+2025-08-20 14:30:38.710 +01:00 [INF] Loaded 3 transactions
+2025-08-20 14:30:44.721 +01:00 [INF] Signing transaction
+2025-08-20 14:30:44.722 +01:00 [INF] Signing transaction for address TDCGvypU1eM8PWurwLoYnpKfTTAkFVnqZH
+2025-08-20 14:30:44.781 +01:00 [INF] Transaction signed successfully
+2025-08-20 14:30:44.800 +01:00 [INF] Transaction signed successfully
+2025-08-20 14:30:44.822 +01:00 [INF] Loaded 3 transactions
+2025-08-20 14:30:54.259 +01:00 [INF] Exporting transaction for broadcasting
+2025-08-20 14:30:54.271 +01:00 [INF] Transaction exported to file: C:\Users\user\Documents\transaction-7aae9407.json
+2025-08-20 14:30:54.271 +01:00 [INF] Transaction exported successfully
+2025-08-20 14:30:54.271 +01:00 [INF] Transaction exported successfully
+2025-08-20 18:31:57.940 +01:00 [INF] Exporting transaction for broadcasting
+2025-08-20 18:31:57.944 +01:00 [INF] Transaction exported to file: C:\Users\user\Documents\transaction-7aae9407.json
+2025-08-20 18:31:57.945 +01:00 [INF] Transaction exported successfully
+2025-08-20 18:31:57.945 +01:00 [INF] Transaction exported successfully
+2025-08-20 23:21:10.383 +01:00 [INF] Logging configured successfully
+2025-08-20 23:21:10.485 +01:00 [INF] Host built successfully
+2025-08-20 23:21:10.498 +01:00 [INF] Host started successfully
+2025-08-20 23:21:10.509 +01:00 [INF] Initializing main window
+2025-08-20 23:21:10.513 +01:00 [INF] Navigating to dashboard
+2025-08-20 23:21:10.630 +01:00 [INF] Successfully navigated to dashboard
+2025-08-20 23:21:10.630 +01:00 [INF] Main window initialized successfully
+2025-08-20 23:21:10.642 +01:00 [INF] MainWindow service resolved successfully
+2025-08-20 23:21:10.816 +01:00 [INF] MainWindow shown successfully
+2025-08-20 23:21:29.981 +01:00 [INF] Wallet unlocked successfully
+2025-08-20 23:21:33.091 +01:00 [INF] Navigating to transactions
+2025-08-20 23:21:33.113 +01:00 [INF] Successfully navigated to transactions
+2025-08-20 23:21:33.138 +01:00 [INF] Loaded 3 transactions
+2025-08-20 23:21:33.149 +01:00 [INF] TransactionView Loaded
+2025-08-20 23:21:51.513 +01:00 [INF] Logging configured successfully
+2025-08-20 23:21:51.617 +01:00 [INF] Host built successfully
+2025-08-20 23:21:51.631 +01:00 [INF] Host started successfully
+2025-08-20 23:21:51.641 +01:00 [INF] Initializing main window
+2025-08-20 23:21:51.645 +01:00 [INF] Navigating to dashboard
+2025-08-20 23:21:51.771 +01:00 [INF] Successfully navigated to dashboard
+2025-08-20 23:21:51.771 +01:00 [INF] Main window initialized successfully
+2025-08-20 23:21:51.783 +01:00 [INF] MainWindow service resolved successfully
+2025-08-20 23:21:52.006 +01:00 [INF] MainWindow shown successfully
+2025-08-20 23:22:16.472 +01:00 [INF] Creating "TRX" transaction for 1
+2025-08-20 23:22:16.475 +01:00 [INF] Creating TRX transaction to TLqhZWWPtBKGNhMJgHAq8rASEj7e14DsGU for 1 TRX
+2025-08-20 23:22:16.479 +01:00 [INF] Creating TRX transaction from TDCGvypU1eM8PWurwLoYnpKfTTAkFVnqZH to TLqhZWWPtBKGNhMJgHAq8rASEj7e14DsGU for 1 TRX
+2025-08-20 23:22:16.483 +01:00 [INF] TRX transaction created successfully. Amount: 1000000 SUN
+2025-08-20 23:22:16.501 +01:00 [INF] TRX transaction created successfully: b3bffabb4720700863cdb2d7fc31eb01
+2025-08-20 23:22:16.512 +01:00 [INF] Loaded 4 transactions
+2025-08-20 23:22:23.075 +01:00 [INF] Signing transaction
+2025-08-20 23:22:23.076 +01:00 [INF] Signing transaction for address TDCGvypU1eM8PWurwLoYnpKfTTAkFVnqZH
+2025-08-20 23:22:23.405 +01:00 [INF] Transaction signed successfully
+2025-08-20 23:22:23.412 +01:00 [INF] Transaction signed successfully
+2025-08-20 23:22:23.428 +01:00 [INF] Loaded 4 transactions
+2025-08-20 23:22:29.623 +01:00 [INF] Exporting transaction for broadcasting
+2025-08-20 23:22:29.629 +01:00 [INF] Transaction exported to file: C:\Users\user\Documents\transaction-b3bffabb.json
+2025-08-20 23:22:29.629 +01:00 [INF] Transaction exported successfully
+2025-08-20 23:22:29.629 +01:00 [INF] Transaction exported successfully
+2025-08-20 23:24:42.661 +01:00 [INF] Locking wallet
+2025-08-20 23:24:42.662 +01:00 [INF] Wallet locked
+2025-08-20 23:24:42.663 +01:00 [INF] Wallet locked successfully
+2025-08-20 23:29:27.990 +01:00 [INF] Logging configured successfully
+2025-08-20 23:29:28.086 +01:00 [INF] Host built successfully
+2025-08-20 23:29:28.100 +01:00 [INF] Host started successfully
+2025-08-20 23:29:28.109 +01:00 [INF] Initializing main window
+2025-08-20 23:29:28.114 +01:00 [INF] Navigating to dashboard
+2025-08-20 23:29:28.240 +01:00 [INF] Successfully navigated to dashboard
+2025-08-20 23:29:28.240 +01:00 [INF] Main window initialized successfully
+2025-08-20 23:29:28.255 +01:00 [INF] MainWindow service resolved successfully
+2025-08-20 23:29:28.436 +01:00 [INF] MainWindow shown successfully
+2025-08-20 23:29:45.242 +01:00 [INF] Wallet unlocked successfully
+2025-08-20 23:29:50.013 +01:00 [INF] Navigating to transactions
+2025-08-20 23:29:50.036 +01:00 [INF] Successfully navigated to transactions
+2025-08-20 23:29:50.047 +01:00 [INF] Loaded 4 transactions
+2025-08-20 23:29:50.073 +01:00 [INF] TransactionView Loaded
+2025-08-20 23:30:13.983 +01:00 [INF] Creating "TRX" transaction for 1
+2025-08-20 23:30:13.985 +01:00 [INF] Creating TRX transaction to TLqhZWWPtBKGNhMJgHAq8rASEj7e14DsGU for 1 TRX
+2025-08-20 23:30:13.989 +01:00 [INF] Creating TRX transaction from TDCGvypU1eM8PWurwLoYnpKfTTAkFVnqZH to TLqhZWWPtBKGNhMJgHAq8rASEj7e14DsGU for 1 TRX
+2025-08-20 23:30:13.993 +01:00 [INF] TRX transaction created successfully. Amount: 1000000 SUN
+2025-08-20 23:30:14.011 +01:00 [INF] TRX transaction created successfully: 48dfc094752ea0da429de6037df9b587
+2025-08-20 23:30:14.023 +01:00 [INF] Loaded 5 transactions
+2025-08-20 23:30:20.165 +01:00 [INF] Signing transaction
+2025-08-20 23:30:20.165 +01:00 [INF] Signing transaction for address TDCGvypU1eM8PWurwLoYnpKfTTAkFVnqZH
+2025-08-20 23:30:20.195 +01:00 [INF] Transaction signed successfully
+2025-08-20 23:30:20.202 +01:00 [INF] Transaction signed successfully
+2025-08-20 23:30:20.215 +01:00 [INF] Loaded 5 transactions
+2025-08-20 23:30:26.082 +01:00 [INF] Exporting transaction for broadcasting
+2025-08-20 23:30:26.091 +01:00 [INF] Transaction exported to file: C:\Users\user\Documents\transaction-48dfc094.json
+2025-08-20 23:30:26.091 +01:00 [INF] Transaction exported successfully
+2025-08-20 23:30:26.091 +01:00 [INF] Transaction exported successfully

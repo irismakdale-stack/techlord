@@ -1,0 +1,8 @@
+﻿{
+    "walletAddress":  "TTestAddress123456789012345678901234567890",
+    "trxBalance":  150.75,
+    "lastVerifiedBlock":  12345678,
+    "lastUpdated":  "2025-08-12T13:35:19.397Z",
+    "usdtBalance":  300.25,
+    "isManual":  true
+}

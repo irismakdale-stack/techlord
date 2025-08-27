@@ -1,0 +1,68 @@
+{
+  "walletAddress": "TG3XXyExBkPp9nzdajDZsozEu4BkaSJozs",
+  "exportedAt": "2024-01-15T10:30:00Z",
+  "version": "1.0",
+  "transactions": [
+    {
+      "txId": "a3ce01cae62a98d1b63bc10fed36d3183056d86b2ddb10492efeccbf1682f508",
+      "blockNumber": 12345678,
+      "timestamp": 1705312200000,
+      "fromAddress": "TLyqzVGLV1srkB7dToTAEqgDSfPtXRJZYH",
+      "toAddress": "TG3XXyExBkPp9nzdajDZsozEu4BkaSJozs",
+      "amount": "1000000",
+      "type": 31,
+      "fee": 100000,
+      "energyUsed": 50000,
+      "bandwidthUsed": 1000,
+      "confirmed": true,
+      "confirmations": 100,
+      "result": 0,
+      "tokenContract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+      "tokenSymbol": "USDT",
+      "tokenDecimals": 6,
+      "direction": 0,
+      "memo": "Test USDT transfer"
+    },
+    {
+      "txId": "b4df02dbf73a99e2c74cd21gfe47e4294167f97c3eec21593ffdddcg2793g619",
+      "blockNumber": 12345679,
+      "timestamp": 1705355400000,
+      "fromAddress": "TG3XXyExBkPp9nzdajDZsozEu4BkaSJozs",
+      "toAddress": "TLyqzVGLV1srkB7dToTAEqgDSfPtXRJZYH",
+      "amount": "5000000",
+      "type": 1,
+      "fee": 1000000,
+      "energyUsed": 0,
+      "bandwidthUsed": 268,
+      "confirmed": true,
+      "confirmations": 50,
+      "result": 0,
+      "direction": 1,
+      "memo": "TRX transfer"
+    }
+  ],
+  "balances": {
+    "trxBalance": 10000000,
+    "tokenBalances": [
+      {
+        "contractAddress": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+        "symbol": "USDT",
+        "name": "Tether USD",
+        "decimals": 6,
+        "balance": "1000000"
+      }
+    ],
+    "lastUpdated": "2024-01-15T10:30:00Z"
+  },
+  "resources": {
+    "energy": 50000,
+    "energyLimit": 100000,
+    "bandwidth": 1000,
+    "bandwidthLimit": 5000,
+    "lastUpdated": "2024-01-15T10:30:00Z"
+  },
+  "dateRange": {
+    "start": "2024-01-01T00:00:00Z",
+    "end": "2024-01-15T10:30:00Z"
+  }
+}

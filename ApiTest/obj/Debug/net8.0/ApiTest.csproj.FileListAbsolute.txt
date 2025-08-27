@@ -1,0 +1,17 @@
+C:\Users\user\Desktop\cd\cold-wallet\ApiTest\bin\Debug\net8.0\ApiTest.exe
+C:\Users\user\Desktop\cd\cold-wallet\ApiTest\bin\Debug\net8.0\ApiTest.deps.json
+C:\Users\user\Desktop\cd\cold-wallet\ApiTest\bin\Debug\net8.0\ApiTest.runtimeconfig.json
+C:\Users\user\Desktop\cd\cold-wallet\ApiTest\bin\Debug\net8.0\ApiTest.dll
+C:\Users\user\Desktop\cd\cold-wallet\ApiTest\bin\Debug\net8.0\ApiTest.pdb
+C:\Users\user\Desktop\cd\cold-wallet\ApiTest\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\user\Desktop\cd\cold-wallet\ApiTest\obj\Debug\net8.0\ApiTest.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\cd\cold-wallet\ApiTest\obj\Debug\net8.0\ApiTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\cd\cold-wallet\ApiTest\obj\Debug\net8.0\ApiTest.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\cd\cold-wallet\ApiTest\obj\Debug\net8.0\ApiTest.AssemblyInfo.cs
+C:\Users\user\Desktop\cd\cold-wallet\ApiTest\obj\Debug\net8.0\ApiTest.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\cd\cold-wallet\ApiTest\obj\Debug\net8.0\ApiTest.csproj.Up2Date
+C:\Users\user\Desktop\cd\cold-wallet\ApiTest\obj\Debug\net8.0\ApiTest.dll
+C:\Users\user\Desktop\cd\cold-wallet\ApiTest\obj\Debug\net8.0\refint\ApiTest.dll
+C:\Users\user\Desktop\cd\cold-wallet\ApiTest\obj\Debug\net8.0\ApiTest.pdb
+C:\Users\user\Desktop\cd\cold-wallet\ApiTest\obj\Debug\net8.0\ApiTest.genruntimeconfig.cache
+C:\Users\user\Desktop\cd\cold-wallet\ApiTest\obj\Debug\net8.0\ref\ApiTest.dll

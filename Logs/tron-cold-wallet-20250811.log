@@ -1,0 +1,200 @@
+2025-08-11 17:02:59.482 +01:00 [INF] Logging configured successfully
+2025-08-11 17:02:59.536 +01:00 [FTL] Failed to start application
+System.IO.FileNotFoundException: The configuration file 'appsettings.json' was not found and is not optional. The expected physical path was 'C:\Users\USER\Desktop\cold-wallet\appsettings.json'.
+   at Microsoft.Extensions.Configuration.FileConfigurationProvider.HandleException(ExceptionDispatchInfo info)
+   at Microsoft.Extensions.Configuration.FileConfigurationProvider.Load(Boolean reload)
+   at Microsoft.Extensions.Configuration.FileConfigurationProvider.Load()
+   at Microsoft.Extensions.Configuration.ConfigurationRoot..ctor(IList`1 providers)
+   at Microsoft.Extensions.Configuration.ConfigurationBuilder.Build()
+   at Microsoft.Extensions.Hosting.HostBuilder.InitializeAppConfiguration()
+   at Microsoft.Extensions.Hosting.HostBuilder.Build()
+   at TronColdWallet.App.OnStartup(StartupEventArgs e) in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\App.xaml.cs:line 33
+2025-08-11 17:04:47.335 +01:00 [INF] Logging configured successfully
+2025-08-11 17:04:48.351 +01:00 [FTL] Failed to start application
+System.IO.FileNotFoundException: The configuration file 'appsettings.json' was not found and is not optional. The expected physical path was 'C:\Users\USER\Desktop\cold-wallet\appsettings.json'.
+   at Microsoft.Extensions.Configuration.FileConfigurationProvider.HandleException(ExceptionDispatchInfo info)
+   at Microsoft.Extensions.Configuration.FileConfigurationProvider.Load(Boolean reload)
+   at Microsoft.Extensions.Configuration.FileConfigurationProvider.Load()
+   at Microsoft.Extensions.Configuration.ConfigurationRoot..ctor(IList`1 providers)
+   at Microsoft.Extensions.Configuration.ConfigurationBuilder.Build()
+   at Microsoft.Extensions.Hosting.HostBuilder.InitializeAppConfiguration()
+   at Microsoft.Extensions.Hosting.HostBuilder.Build()
+   at TronColdWallet.App.OnStartup(StartupEventArgs e) in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\App.xaml.cs:line 33
+2025-08-11 17:09:58.522 +01:00 [INF] Logging configured successfully
+2025-08-11 17:09:59.385 +01:00 [INF] Host built successfully
+2025-08-11 17:09:59.399 +01:00 [INF] Host started successfully
+2025-08-11 17:09:59.410 +01:00 [INF] Initializing main window
+2025-08-11 17:09:59.414 +01:00 [INF] Created data directory: C:\Users\USER\Desktop\cold-wallet\Data
+2025-08-11 17:09:59.416 +01:00 [INF] Navigating to wallet management
+2025-08-11 17:09:59.882 +01:00 [INF] Successfully navigated to wallet management
+2025-08-11 17:09:59.882 +01:00 [INF] Main window initialized successfully
+2025-08-11 17:09:59.895 +01:00 [INF] MainWindow service resolved successfully
+2025-08-11 17:10:00.131 +01:00 [INF] MainWindow shown successfully
+2025-08-11 17:10:13.778 +01:00 [INF] Navigating to settings
+2025-08-11 17:10:13.794 +01:00 [INF] Successfully navigated to settings
+2025-08-11 17:10:20.387 +01:00 [INF] Navigating to wallet management
+2025-08-11 17:10:20.392 +01:00 [INF] Successfully navigated to wallet management
+2025-08-11 17:10:23.255 +01:00 [INF] Navigating to settings
+2025-08-11 17:10:23.258 +01:00 [INF] Successfully navigated to settings
+2025-08-11 17:10:41.790 +01:00 [INF] Navigating to wallet management
+2025-08-11 17:10:41.794 +01:00 [INF] Successfully navigated to wallet management
+2025-08-11 17:10:44.715 +01:00 [INF] Application state refreshed
+2025-08-11 17:23:10.516 +01:00 [INF] Logging configured successfully
+2025-08-11 17:23:10.607 +01:00 [INF] Host built successfully
+2025-08-11 17:23:10.621 +01:00 [INF] Host started successfully
+2025-08-11 17:23:10.631 +01:00 [INF] Initializing main window
+2025-08-11 17:23:10.634 +01:00 [INF] Navigating to wallet management
+2025-08-11 17:23:10.754 +01:00 [INF] Successfully navigated to wallet management
+2025-08-11 17:23:10.754 +01:00 [INF] Main window initialized successfully
+2025-08-11 17:23:10.765 +01:00 [INF] MainWindow service resolved successfully
+2025-08-11 17:23:10.920 +01:00 [INF] MainWindow shown successfully
+2025-08-11 20:51:42.448 +01:00 [INF] Application state refreshed
+2025-08-11 20:51:43.467 +01:00 [INF] Navigating to settings
+2025-08-11 20:51:43.490 +01:00 [INF] Successfully navigated to settings
+2025-08-11 20:52:02.921 +01:00 [INF] Navigating to wallet management
+2025-08-11 20:52:02.932 +01:00 [INF] Successfully navigated to wallet management
+2025-08-11 21:01:33.568 +01:00 [INF] Logging configured successfully
+2025-08-11 21:01:33.733 +01:00 [INF] Host built successfully
+2025-08-11 21:01:33.761 +01:00 [INF] Host started successfully
+2025-08-11 21:01:33.779 +01:00 [INF] Initializing main window
+2025-08-11 21:01:33.784 +01:00 [INF] Navigating to wallet management
+2025-08-11 21:01:33.983 +01:00 [INF] Successfully navigated to wallet management
+2025-08-11 21:01:33.983 +01:00 [INF] Main window initialized successfully
+2025-08-11 21:01:34.002 +01:00 [INF] MainWindow service resolved successfully
+2025-08-11 21:01:34.232 +01:00 [INF] MainWindow shown successfully
+2025-08-11 21:03:52.530 +01:00 [INF] Application state refreshed
+2025-08-11 21:03:53.565 +01:00 [INF] Application state refreshed
+2025-08-11 21:03:54.244 +01:00 [INF] Application state refreshed
+2025-08-11 21:03:54.799 +01:00 [INF] Application state refreshed
+2025-08-11 21:03:55.420 +01:00 [INF] Application state refreshed
+2025-08-11 21:03:55.641 +01:00 [INF] Application state refreshed
+2025-08-11 21:03:55.829 +01:00 [INF] Application state refreshed
+2025-08-11 21:03:56.047 +01:00 [INF] Application state refreshed
+2025-08-11 21:14:26.421 +01:00 [INF] Logging configured successfully
+2025-08-11 21:14:26.527 +01:00 [INF] Host built successfully
+2025-08-11 21:14:26.545 +01:00 [INF] Host started successfully
+2025-08-11 21:14:26.560 +01:00 [INF] Initializing main window
+2025-08-11 21:14:26.564 +01:00 [INF] Navigating to wallet management
+2025-08-11 21:14:26.689 +01:00 [INF] Successfully navigated to wallet management
+2025-08-11 21:14:26.689 +01:00 [INF] Main window initialized successfully
+2025-08-11 21:14:26.700 +01:00 [INF] MainWindow service resolved successfully
+2025-08-11 21:14:26.875 +01:00 [INF] MainWindow shown successfully
+2025-08-11 21:14:35.816 +01:00 [INF] Application state refreshed
+2025-08-11 21:14:36.758 +01:00 [INF] Application state refreshed
+2025-08-11 21:14:36.972 +01:00 [INF] Application state refreshed
+2025-08-11 21:14:37.180 +01:00 [INF] Application state refreshed
+2025-08-11 21:14:37.401 +01:00 [INF] Application state refreshed
+2025-08-11 21:14:37.636 +01:00 [INF] Application state refreshed
+2025-08-11 21:14:37.847 +01:00 [INF] Application state refreshed
+2025-08-11 21:16:03.553 +01:00 [INF] Application state refreshed
+2025-08-11 21:16:04.926 +01:00 [INF] Navigating to settings
+2025-08-11 21:16:04.941 +01:00 [INF] Successfully navigated to settings
+2025-08-11 21:16:08.210 +01:00 [INF] Starting wallet creation process
+2025-08-11 21:16:20.661 +01:00 [INF] Navigating to wallet management
+2025-08-11 21:16:20.668 +01:00 [INF] Successfully navigated to wallet management
+2025-08-11 21:16:23.966 +01:00 [INF] Application state refreshed
+2025-08-11 21:19:32.797 +01:00 [INF] Logging configured successfully
+2025-08-11 21:19:32.895 +01:00 [INF] Host built successfully
+2025-08-11 21:19:32.909 +01:00 [INF] Host started successfully
+2025-08-11 21:19:32.919 +01:00 [INF] Initializing main window
+2025-08-11 21:19:32.923 +01:00 [INF] Navigating to dashboard
+2025-08-11 21:19:33.050 +01:00 [INF] Successfully navigated to dashboard
+2025-08-11 21:19:33.050 +01:00 [INF] Main window initialized successfully
+2025-08-11 21:19:33.061 +01:00 [INF] MainWindow service resolved successfully
+2025-08-11 21:19:33.255 +01:00 [INF] MainWindow shown successfully
+2025-08-11 21:20:00.130 +01:00 [ERR] Failed to unlock wallet
+System.FormatException: Invalid public key
+   at NBitcoin.PubKey..ctor(Byte[] bytes)
+   at TronColdWallet.Core.Models.Wallet.FromEncryptedData(EncryptedWalletData walletData) in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet.Core\Models\Wallet.cs:line 199
+   at TronColdWallet.Services.WalletService.UnlockWalletAsync(String password) in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Services\WalletService.cs:line 171
+2025-08-11 21:20:06.420 +01:00 [WRN] Error dialog shown: Unlock Failed - Invalid password or corrupted wallet file.
+2025-08-11 21:20:12.798 +01:00 [ERR] Failed to unlock wallet
+System.FormatException: Invalid public key
+   at NBitcoin.PubKey..ctor(Byte[] bytes)
+   at TronColdWallet.Core.Models.Wallet.FromEncryptedData(EncryptedWalletData walletData) in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet.Core\Models\Wallet.cs:line 199
+   at TronColdWallet.Services.WalletService.UnlockWalletAsync(String password) in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Services\WalletService.cs:line 171
+2025-08-11 22:37:46.866 +01:00 [INF] Logging configured successfully
+2025-08-11 22:37:46.958 +01:00 [INF] Host built successfully
+2025-08-11 22:37:46.971 +01:00 [INF] Host started successfully
+2025-08-11 22:37:46.981 +01:00 [INF] Initializing main window
+2025-08-11 22:37:46.987 +01:00 [INF] Navigating to dashboard
+2025-08-11 22:37:47.088 +01:00 [ERR] Failed to navigate to dashboard
+System.Windows.Markup.XamlParseException: 'Provide value on 'System.Windows.StaticResourceExtension' threw an exception.' Line number '14' and line position '32'.
+ ---> System.Exception: Cannot find resource named 'SubheaderTextStyle'. Resource names are case sensitive.
+   at System.Windows.StaticResourceExtension.ProvideValueInternal(IServiceProvider serviceProvider, Boolean allowDeferredReference)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CallProvideValue(MarkupExtension me, IServiceProvider serviceProvider)
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at TronColdWallet.Views.WalletManagementView.InitializeComponent() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Views\WalletManagementView.xaml:line 1
+   at TronColdWallet.Views.WalletManagementView..ctor() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Views\WalletManagementView.xaml.cs:line 14
+   at TronColdWallet.Views.WalletManagementView..ctor(WalletManagementViewModel viewModel) in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Views\WalletManagementView.xaml.cs:line 17
+   at TronColdWallet.ViewModels.MainWindowViewModel.NavigateToDashboard() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\ViewModels\MainWindowViewModel.cs:line 223
+2025-08-11 22:37:47.102 +01:00 [INF] Main window initialized successfully
+2025-08-11 22:37:47.105 +01:00 [FTL] Failed to start application
+System.Windows.Markup.XamlParseException: 'Provide value on 'System.Windows.StaticResourceExtension' threw an exception.' Line number '11' and line position '9'.
+ ---> System.Exception: Cannot find resource named 'BackgroundBrush'. Resource names are case sensitive.
+   at System.Windows.StaticResourceExtension.ProvideValueInternal(IServiceProvider serviceProvider, Boolean allowDeferredReference)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CallProvideValue(MarkupExtension me, IServiceProvider serviceProvider)
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at TronColdWallet.Views.MainWindow.InitializeComponent() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Views\MainWindow.xaml:line 1
+   at TronColdWallet.Views.MainWindow..ctor(MainWindowViewModel viewModel) in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Views\MainWindow.xaml.cs:line 17
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitDisposeCache(ServiceCallSite transientCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at TronColdWallet.App.OnStartup(StartupEventArgs e) in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\App.xaml.cs:line 41
+2025-08-11 22:44:53.723 +01:00 [INF] Logging configured successfully
+2025-08-11 22:44:53.849 +01:00 [INF] Host built successfully
+2025-08-11 22:44:53.862 +01:00 [INF] Host started successfully
+2025-08-11 22:44:53.872 +01:00 [INF] Initializing main window
+2025-08-11 22:44:53.877 +01:00 [INF] Navigating to dashboard
+2025-08-11 22:44:54.009 +01:00 [INF] Successfully navigated to dashboard
+2025-08-11 22:44:54.009 +01:00 [INF] Main window initialized successfully
+2025-08-11 22:44:54.022 +01:00 [INF] MainWindow service resolved successfully
+2025-08-11 22:44:54.235 +01:00 [INF] MainWindow shown successfully
+2025-08-11 22:45:05.773 +01:00 [INF] Navigating to transactions
+2025-08-11 22:45:05.783 +01:00 [INF] Loaded 0 transactions
+2025-08-11 22:45:05.813 +01:00 [INF] Successfully navigated to transactions
+2025-08-11 22:48:44.930 +01:00 [INF] Logging configured successfully
+2025-08-11 22:48:45.049 +01:00 [INF] Host built successfully
+2025-08-11 22:48:45.064 +01:00 [INF] Host started successfully
+2025-08-11 22:48:45.075 +01:00 [INF] Initializing main window
+2025-08-11 22:48:45.083 +01:00 [INF] Navigating to dashboard
+2025-08-11 22:48:45.227 +01:00 [INF] Successfully navigated to dashboard
+2025-08-11 22:48:45.227 +01:00 [INF] Main window initialized successfully
+2025-08-11 22:48:45.241 +01:00 [INF] MainWindow service resolved successfully
+2025-08-11 22:48:45.427 +01:00 [INF] MainWindow shown successfully
+2025-08-11 22:48:52.704 +01:00 [INF] Navigating to transactions
+2025-08-11 22:48:52.714 +01:00 [INF] Loaded 0 transactions
+2025-08-11 22:48:52.743 +01:00 [INF] Successfully navigated to transactions
+2025-08-11 22:54:08.627 +01:00 [INF] Logging configured successfully
+2025-08-11 22:54:08.747 +01:00 [INF] Host built successfully
+2025-08-11 22:54:08.764 +01:00 [INF] Host started successfully
+2025-08-11 22:54:08.775 +01:00 [INF] Initializing main window
+2025-08-11 22:54:08.781 +01:00 [INF] Navigating to dashboard
+2025-08-11 22:54:08.931 +01:00 [INF] Successfully navigated to dashboard
+2025-08-11 22:54:08.931 +01:00 [INF] Main window initialized successfully
+2025-08-11 22:54:08.943 +01:00 [INF] MainWindow service resolved successfully
+2025-08-11 22:54:09.158 +01:00 [INF] MainWindow shown successfully
+2025-08-11 22:54:28.062 +01:00 [INF] Navigating to transactions
+2025-08-11 22:54:28.075 +01:00 [INF] Loaded 0 transactions
+2025-08-11 22:54:28.121 +01:00 [INF] Successfully navigated to transactions

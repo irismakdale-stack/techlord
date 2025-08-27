@@ -1,0 +1,5 @@
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.OnlineDataRetriever\obj\Debug\net8.0\win-x64\TronColdWallet.OnlineDataRetriever.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.OnlineDataRetriever\obj\Debug\net8.0\win-x64\TronColdWallet.OnlineDataRetriever.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.OnlineDataRetriever\obj\Debug\net8.0\win-x64\TronColdWallet.OnlineDataRetriever.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.OnlineDataRetriever\obj\Debug\net8.0\win-x64\TronColdWallet.OnlineDataRetriever.AssemblyInfo.cs
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.OnlineDataRetriever\obj\Debug\net8.0\win-x64\TronColdWallet.OnlineDataRetriever.csproj.CoreCompileInputs.cache

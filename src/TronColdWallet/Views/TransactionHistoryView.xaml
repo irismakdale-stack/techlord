@@ -1,0 +1,215 @@
+<UserControl x:Class="TronColdWallet.Views.TransactionHistoryView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:TronColdWallet.Views"
+             mc:Ignorable="d" 
+             d:DesignHeight="600" d:DesignWidth="1000">
+    
+    <UserControl.Resources>
+        <Style x:Key="HeaderTextStyle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Margin" Value="0,0,0,10"/>
+        </Style>
+        
+        <Style x:Key="SectionBorderStyle" TargetType="Border">
+            <Setter Property="BorderBrush" Value="#E0E0E0"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="5"/>
+            <Setter Property="Padding" Value="15"/>
+            <Setter Property="Margin" Value="0,0,0,15"/>
+            <Setter Property="Background" Value="White"/>
+        </Style>
+        
+        <Style x:Key="ActionButtonStyle" TargetType="Button">
+            <Setter Property="Padding" Value="15,8"/>
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="Background" Value="#2196F3"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="3">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+        </Style>
+    </UserControl.Resources>
+
+    <Grid Background="#F5F5F5">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Border Grid.Row="0" Style="{StaticResource SectionBorderStyle}">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                
+                <StackPanel Grid.Column="0">
+                    <TextBlock Text="Transaction History Management" Style="{StaticResource HeaderTextStyle}"/>
+                    <TextBlock Text="Comprehensive transaction history with blockchain data import capabilities" 
+                               Foreground="#666" FontSize="12"/>
+                </StackPanel>
+                
+                <StackPanel Grid.Column="1" Orientation="Horizontal">
+                    <Button Content="Import Data" Style="{StaticResource ActionButtonStyle}" 
+                            Command="{Binding ImportDataCommand}"/>
+                    <Button Content="Export History" Style="{StaticResource ActionButtonStyle}" 
+                            Command="{Binding ExportHistoryCommand}"/>
+                    <Button Content="Analyze Patterns" Style="{StaticResource ActionButtonStyle}" 
+                            Command="{Binding AnalyzePatternsCommand}"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- Filters and Controls -->
+        <Border Grid.Row="1" Style="{StaticResource SectionBorderStyle}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                
+                <!-- Filter Controls -->
+                <Grid Grid.Row="0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="150"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="150"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="150"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="150"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    
+                    <TextBlock Grid.Column="0" Text="Start Date:" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                    <DatePicker Grid.Column="1" SelectedDate="{Binding StartDate}" Margin="0,0,15,0"/>
+                    
+                    <TextBlock Grid.Column="2" Text="End Date:" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                    <DatePicker Grid.Column="3" SelectedDate="{Binding EndDate}" Margin="0,0,15,0"/>
+                    
+                    <TextBlock Grid.Column="4" Text="Type:" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                    <ComboBox Grid.Column="5" SelectedItem="{Binding SelectedTransactionType}" 
+                              ItemsSource="{Binding TransactionTypes}" Margin="0,0,15,0"/>
+                    
+                    <TextBlock Grid.Column="6" Text="Status:" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                    <ComboBox Grid.Column="7" SelectedItem="{Binding SelectedStatus}" 
+                              ItemsSource="{Binding TransactionStatuses}" Margin="0,0,15,0"/>
+                    
+                    <Button Grid.Column="9" Content="Apply Filters" Style="{StaticResource ActionButtonStyle}"
+                            Command="{Binding ApplyFiltersCommand}"/>
+                </Grid>
+                
+                <!-- Search and Summary -->
+                <Grid Grid.Row="1" Margin="0,10,0,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="300"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    
+                    <TextBlock Grid.Column="0" Text="Search:" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                    <TextBox Grid.Column="1" Text="{Binding SearchText, UpdateSourceTrigger=PropertyChanged}" 
+                             Margin="0,0,15,0"/>
+                    
+                    <StackPanel Grid.Column="2" Orientation="Horizontal" HorizontalAlignment="Right">
+                        <TextBlock Text="{Binding TransactionSummary}" VerticalAlignment="Center" 
+                                   Foreground="#666" FontSize="12"/>
+                    </StackPanel>
+                    
+                    <Button Grid.Column="3" Content="Refresh" Style="{StaticResource ActionButtonStyle}"
+                            Command="{Binding RefreshCommand}"/>
+                </Grid>
+            </Grid>
+        </Border>
+
+        <!-- Transaction List -->
+        <Border Grid.Row="2" Style="{StaticResource SectionBorderStyle}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                
+                <TextBlock Grid.Row="0" Text="Transaction History" Style="{StaticResource HeaderTextStyle}"/>
+                
+                <DataGrid Grid.Row="1" ItemsSource="{Binding Transactions}" 
+                          SelectedItem="{Binding SelectedTransaction}"
+                          AutoGenerateColumns="False" 
+                          CanUserAddRows="False" 
+                          CanUserDeleteRows="False"
+                          IsReadOnly="True"
+                          GridLinesVisibility="Horizontal"
+                          HeadersVisibility="Column"
+                          AlternatingRowBackground="#F9F9F9">
+                    
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Date/Time" Binding="{Binding FormattedTimestamp}" Width="140"/>
+                        <DataGridTextColumn Header="Type" Binding="{Binding Type}" Width="120"/>
+                        <DataGridTextColumn Header="From" Binding="{Binding FromAddressShort}" Width="120"/>
+                        <DataGridTextColumn Header="To" Binding="{Binding ToAddressShort}" Width="120"/>
+                        <DataGridTextColumn Header="Amount" Binding="{Binding FormattedAmount}" Width="120">
+                            <DataGridTextColumn.ElementStyle>
+                                <Style TargetType="TextBlock">
+                                    <Setter Property="HorizontalAlignment" Value="Right"/>
+                                    <Setter Property="FontFamily" Value="Consolas"/>
+                                </Style>
+                            </DataGridTextColumn.ElementStyle>
+                        </DataGridTextColumn>
+                        <DataGridTextColumn Header="Fee" Binding="{Binding FormattedFee}" Width="100">
+                            <DataGridTextColumn.ElementStyle>
+                                <Style TargetType="TextBlock">
+                                    <Setter Property="HorizontalAlignment" Value="Right"/>
+                                    <Setter Property="FontFamily" Value="Consolas"/>
+                                </Style>
+                            </DataGridTextColumn.ElementStyle>
+                        </DataGridTextColumn>
+                        <DataGridTextColumn Header="Status" Binding="{Binding Status}" Width="100"/>
+                        <DataGridTextColumn Header="TxID" Binding="{Binding TxIdShort}" Width="120"/>
+                        <DataGridTextColumn Header="Memo" Binding="{Binding Memo}" Width="*"/>
+                    </DataGrid.Columns>
+                    
+                    <DataGrid.ContextMenu>
+                        <ContextMenu>
+                            <MenuItem Header="View Details" Command="{Binding ViewTransactionDetailsCommand}"/>
+                            <MenuItem Header="Copy Transaction ID" Command="{Binding CopyTransactionIdCommand}"/>
+                            <MenuItem Header="Copy Address" Command="{Binding CopyAddressCommand}"/>
+                            <Separator/>
+                            <MenuItem Header="Export Transaction" Command="{Binding ExportTransactionCommand}"/>
+                            <MenuItem Header="Add to Category" Command="{Binding CategorizeTransactionCommand}"/>
+                        </ContextMenu>
+                    </DataGrid.ContextMenu>
+                </DataGrid>
+                
+                <!-- Pagination -->
+                <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,10,0,0">
+                    <Button Content="First" Command="{Binding FirstPageCommand}" Style="{StaticResource ActionButtonStyle}"/>
+                    <Button Content="Previous" Command="{Binding PreviousPageCommand}" Style="{StaticResource ActionButtonStyle}"/>
+                    <TextBlock Text="{Binding PageInfo}" VerticalAlignment="Center" Margin="15,0"/>
+                    <Button Content="Next" Command="{Binding NextPageCommand}" Style="{StaticResource ActionButtonStyle}"/>
+                    <Button Content="Last" Command="{Binding LastPageCommand}" Style="{StaticResource ActionButtonStyle}"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

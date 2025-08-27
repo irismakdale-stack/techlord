@@ -1,0 +1,224 @@
+<UserControl x:Class="TronColdWallet.Views.DataImportView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:TronColdWallet.Views"
+             mc:Ignorable="d" 
+             d:DesignHeight="700" d:DesignWidth="900">
+    
+    <UserControl.Resources>
+        <Style x:Key="HeaderTextStyle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Margin" Value="0,0,0,10"/>
+        </Style>
+        
+        <Style x:Key="SectionBorderStyle" TargetType="Border">
+            <Setter Property="BorderBrush" Value="#E0E0E0"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="5"/>
+            <Setter Property="Padding" Value="15"/>
+            <Setter Property="Margin" Value="0,0,0,15"/>
+            <Setter Property="Background" Value="White"/>
+        </Style>
+        
+        <Style x:Key="ActionButtonStyle" TargetType="Button">
+            <Setter Property="Padding" Value="15,8"/>
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="Background" Value="#2196F3"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="3">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+        </Style>
+        
+        <Style x:Key="WarningButtonStyle" TargetType="Button" BasedOn="{StaticResource ActionButtonStyle}">
+            <Setter Property="Background" Value="#FF9800"/>
+        </Style>
+        
+        <Style x:Key="DangerButtonStyle" TargetType="Button" BasedOn="{StaticResource ActionButtonStyle}">
+            <Setter Property="Background" Value="#F44336"/>
+        </Style>
+    </UserControl.Resources>
+
+    <Grid Background="#F5F5F5">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Border Grid.Row="0" Style="{StaticResource SectionBorderStyle}">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                
+                <StackPanel Grid.Column="0">
+                    <TextBlock Text="Blockchain Data Import" Style="{StaticResource HeaderTextStyle}"/>
+                    <TextBlock Text="Securely import transaction history and account data from blockchain APIs" 
+                               Foreground="#666" FontSize="12"/>
+                </StackPanel>
+                
+                <StackPanel Grid.Column="1" Orientation="Horizontal">
+                    <Button Content="Export Addresses" Style="{StaticResource ActionButtonStyle}" 
+                            Command="{Binding ExportAddressesCommand}"/>
+                    <Button Content="Validate Environment" Style="{StaticResource WarningButtonStyle}" 
+                            Command="{Binding ValidateEnvironmentCommand}"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- Security Status -->
+        <Border Grid.Row="1" Style="{StaticResource SectionBorderStyle}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                
+                <TextBlock Grid.Row="0" Text="Security Status" Style="{StaticResource HeaderTextStyle}"/>
+                
+                <Grid Grid.Row="1">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    
+                    <StackPanel Grid.Column="0" Orientation="Horizontal">
+                        <Ellipse Width="12" Height="12" Fill="{Binding SecurityStatusColor}" Margin="0,0,10,0"/>
+                        <TextBlock Text="{Binding SecurityStatusText}" VerticalAlignment="Center" FontWeight="SemiBold"/>
+                    </StackPanel>
+                    
+                    <TextBlock Grid.Column="1" Text="{Binding SecurityStatusDescription}" 
+                               VerticalAlignment="Center" Margin="15,0" Foreground="#666"/>
+                    
+                    <Button Grid.Column="2" Content="Check Security" Style="{StaticResource ActionButtonStyle}"
+                            Command="{Binding CheckSecurityCommand}"/>
+                </Grid>
+            </Grid>
+        </Border>
+
+        <!-- Import Options -->
+        <Border Grid.Row="2" Style="{StaticResource SectionBorderStyle}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                
+                <TextBlock Grid.Row="0" Text="Import Options" Style="{StaticResource HeaderTextStyle}"/>
+                
+                <!-- File Import -->
+                <Grid Grid.Row="1" Margin="0,0,0,15">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    
+                    <TextBlock Grid.Column="0" Text="Data Package:" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                    <TextBox Grid.Column="1" Text="{Binding SelectedFilePath}" IsReadOnly="True" 
+                             Background="#F9F9F9" Margin="0,0,10,0"/>
+                    <Button Grid.Column="2" Content="Browse..." Style="{StaticResource ActionButtonStyle}"
+                            Command="{Binding BrowseFileCommand}"/>
+                    <Button Grid.Column="3" Content="Import" Style="{StaticResource ActionButtonStyle}"
+                            Command="{Binding ImportFileCommand}" IsEnabled="{Binding CanImport}"/>
+                </Grid>
+                
+                <!-- Import Settings -->
+                <Grid Grid.Row="2">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    
+                    <StackPanel Grid.Column="0">
+                        <CheckBox Content="Validate data integrity" IsChecked="{Binding ValidateIntegrity}" Margin="0,0,0,5"/>
+                        <CheckBox Content="Perform security checks" IsChecked="{Binding PerformSecurityChecks}" Margin="0,0,0,5"/>
+                        <CheckBox Content="Merge duplicate transactions" IsChecked="{Binding MergeDuplicates}"/>
+                    </StackPanel>
+                    
+                    <StackPanel Grid.Column="1">
+                        <CheckBox Content="Import transaction history" IsChecked="{Binding ImportTransactions}" Margin="0,0,0,5"/>
+                        <CheckBox Content="Import account balances" IsChecked="{Binding ImportBalances}" Margin="0,0,0,5"/>
+                        <CheckBox Content="Import token balances" IsChecked="{Binding ImportTokens}"/>
+                    </StackPanel>
+                    
+                    <StackPanel Grid.Column="2">
+                        <CheckBox Content="Create backup before import" IsChecked="{Binding CreateBackup}" Margin="0,0,0,5"/>
+                        <CheckBox Content="Generate import report" IsChecked="{Binding GenerateReport}" Margin="0,0,0,5"/>
+                        <CheckBox Content="Auto-categorize transactions" IsChecked="{Binding AutoCategorize}"/>
+                    </StackPanel>
+                </Grid>
+            </Grid>
+        </Border>
+
+        <!-- Import Progress and Results -->
+        <Border Grid.Row="3" Style="{StaticResource SectionBorderStyle}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                
+                <TextBlock Grid.Row="0" Text="Import Progress" Style="{StaticResource HeaderTextStyle}"/>
+                
+                <!-- Progress Bar -->
+                <Grid Grid.Row="1" Margin="0,0,0,15">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    
+                    <ProgressBar Grid.Column="0" Value="{Binding ImportProgress}" Maximum="100" 
+                                 Height="20" Margin="0,0,10,0"/>
+                    <TextBlock Grid.Column="1" Text="{Binding ImportProgressText}" VerticalAlignment="Center"/>
+                </Grid>
+                
+                <!-- Import Log -->
+                <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Auto">
+                    <TextBox Text="{Binding ImportLog}" IsReadOnly="True" 
+                             Background="#F9F9F9" BorderThickness="1" BorderBrush="#E0E0E0"
+                             FontFamily="Consolas" FontSize="11" TextWrapping="Wrap"
+                             VerticalScrollBarVisibility="Auto"/>
+                </ScrollViewer>
+                
+                <!-- Action Buttons -->
+                <StackPanel Grid.Row="3" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,15,0,0">
+                    <Button Content="Clear Log" Style="{StaticResource ActionButtonStyle}"
+                            Command="{Binding ClearLogCommand}"/>
+                    <Button Content="Save Log" Style="{StaticResource ActionButtonStyle}"
+                            Command="{Binding SaveLogCommand}"/>
+                    <Button Content="View Report" Style="{StaticResource ActionButtonStyle}"
+                            Command="{Binding ViewReportCommand}" IsEnabled="{Binding HasReport}"/>
+                    <Button Content="Validate Data" Style="{StaticResource WarningButtonStyle}"
+                            Command="{Binding ValidateDataCommand}" IsEnabled="{Binding HasImportedData}"/>
+                    <Button Content="Clear Imported Data" Style="{StaticResource DangerButtonStyle}"
+                            Command="{Binding ClearDataCommand}" IsEnabled="{Binding HasImportedData}"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

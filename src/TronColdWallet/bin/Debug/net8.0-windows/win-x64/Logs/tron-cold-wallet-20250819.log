@@ -1,0 +1,6 @@
+2025-08-19 22:50:47.226 +01:00 [INF] Creating "TRX" transaction for 1
+2025-08-19 22:50:47.229 +01:00 [INF] Creating TRX transaction to TLqhZWWPtBKGNhMJgHAq8rASEj7e14DsGU for 1 TRX
+2025-08-19 22:50:47.231 +01:00 [INF] Creating TRX transaction from TDCGvypU1eM8PWurwLoYnpKfTTAkFVnqZH to TLqhZWWPtBKGNhMJgHAq8rASEj7e14DsGU for 1 TRX
+2025-08-19 22:50:47.238 +01:00 [INF] TRX transaction created successfully. Amount: 1000000 SUN
+2025-08-19 22:50:47.302 +01:00 [INF] TRX transaction created successfully: null
+2025-08-19 22:50:47.344 +01:00 [INF] Loaded 1 transactions

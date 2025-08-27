@@ -1,0 +1,10 @@
+2025-08-21 12:42:37.482 +01:00 [INF] Navigating to dashboard
+2025-08-21 12:42:37.507 +01:00 [INF] Successfully navigated to dashboard
+2025-08-21 12:42:37.523 +01:00 [INF] TransactionView Unloaded
+2025-08-21 13:50:25.424 +01:00 [INF] Navigating to transactions
+2025-08-21 13:50:25.437 +01:00 [INF] Successfully navigated to transactions
+2025-08-21 13:50:25.462 +01:00 [INF] TransactionView Loaded
+2025-08-21 13:50:25.465 +01:00 [INF] Loaded 5 transactions
+2025-08-21 14:21:41.454 +01:00 [INF] Locking wallet
+2025-08-21 14:21:41.457 +01:00 [INF] Wallet locked
+2025-08-21 14:21:41.458 +01:00 [INF] Wallet locked successfully

@@ -1,0 +1,17 @@
+C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet.Crypto\obj\Release\net8.0\TronColdWallet.Crypto.csproj.AssemblyReference.cache
+C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet.Crypto\obj\Release\net8.0\TronColdWallet.Crypto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet.Crypto\obj\Release\net8.0\TronColdWallet.Crypto.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet.Crypto\obj\Release\net8.0\TronColdWallet.Crypto.AssemblyInfo.cs
+C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet.Crypto\obj\Release\net8.0\TronColdWallet.Crypto.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Crypto\bin\Release\net8.0\TronColdWallet.Crypto.deps.json
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Crypto\bin\Release\net8.0\TronColdWallet.Crypto.dll
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Crypto\bin\Release\net8.0\TronColdWallet.Crypto.pdb
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Crypto\obj\Release\net8.0\TronColdWallet.Crypto.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Crypto\obj\Release\net8.0\TronColdWallet.Crypto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Crypto\obj\Release\net8.0\TronColdWallet.Crypto.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Crypto\obj\Release\net8.0\TronColdWallet.Crypto.AssemblyInfo.cs
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Crypto\obj\Release\net8.0\TronColdWallet.Crypto.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Crypto\obj\Release\net8.0\TronColdWallet.Crypto.dll
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Crypto\obj\Release\net8.0\refint\TronColdWallet.Crypto.dll
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Crypto\obj\Release\net8.0\TronColdWallet.Crypto.pdb
+C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet.Crypto\obj\Release\net8.0\ref\TronColdWallet.Crypto.dll

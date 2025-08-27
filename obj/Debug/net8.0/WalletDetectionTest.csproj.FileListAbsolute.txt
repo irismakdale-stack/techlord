@@ -1,0 +1,4 @@
+C:\Users\USER\Desktop\cold-wallet\obj\Debug\net8.0\WalletDetectionTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\cold-wallet\obj\Debug\net8.0\WalletDetectionTest.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\cold-wallet\obj\Debug\net8.0\WalletDetectionTest.AssemblyInfo.cs
+C:\Users\USER\Desktop\cold-wallet\obj\Debug\net8.0\WalletDetectionTest.csproj.CoreCompileInputs.cache

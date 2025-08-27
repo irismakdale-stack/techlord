@@ -1,0 +1,12 @@
+C:\Users\user\Desktop\cd\cold-wallet\TronColdWalletSync.Core\bin\Debug\net9.0\TronColdWalletSync.Core.deps.json
+C:\Users\user\Desktop\cd\cold-wallet\TronColdWalletSync.Core\bin\Debug\net9.0\TronColdWalletSync.Core.dll
+C:\Users\user\Desktop\cd\cold-wallet\TronColdWalletSync.Core\bin\Debug\net9.0\TronColdWalletSync.Core.pdb
+C:\Users\user\Desktop\cd\cold-wallet\TronColdWalletSync.Core\obj\Debug\net9.0\TronColdWalletSync.Core.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\cd\cold-wallet\TronColdWalletSync.Core\obj\Debug\net9.0\TronColdWalletSync.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\cd\cold-wallet\TronColdWalletSync.Core\obj\Debug\net9.0\TronColdWalletSync.Core.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\cd\cold-wallet\TronColdWalletSync.Core\obj\Debug\net9.0\TronColdWalletSync.Core.AssemblyInfo.cs
+C:\Users\user\Desktop\cd\cold-wallet\TronColdWalletSync.Core\obj\Debug\net9.0\TronColdWalletSync.Core.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\cd\cold-wallet\TronColdWalletSync.Core\obj\Debug\net9.0\TronColdWalletSync.Core.dll
+C:\Users\user\Desktop\cd\cold-wallet\TronColdWalletSync.Core\obj\Debug\net9.0\refint\TronColdWalletSync.Core.dll
+C:\Users\user\Desktop\cd\cold-wallet\TronColdWalletSync.Core\obj\Debug\net9.0\TronColdWalletSync.Core.pdb
+C:\Users\user\Desktop\cd\cold-wallet\TronColdWalletSync.Core\obj\Debug\net9.0\ref\TronColdWalletSync.Core.dll

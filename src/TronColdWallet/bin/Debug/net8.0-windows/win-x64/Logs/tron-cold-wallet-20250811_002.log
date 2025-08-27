@@ -1,0 +1,239 @@
+2025-08-11 11:54:43.171 +01:00 [INF] Initializing main window
+2025-08-11 11:54:43.442 +01:00 [INF] Navigated to wallet management
+2025-08-11 11:54:43.443 +01:00 [INF] Main window initialized successfully
+2025-08-11 12:38:06.019 +01:00 [ERR] Failed to show wallet creation dialog
+System.Windows.Markup.XamlParseException: 'Provide value on 'System.Windows.StaticResourceExtension' threw an exception.' Line number '49' and line position '26'.
+ ---> System.Exception: Cannot find resource named 'TextBoxStyle'. Resource names are case sensitive.
+   at System.Windows.StaticResourceExtension.ProvideValueInternal(IServiceProvider serviceProvider, Boolean allowDeferredReference)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CallProvideValue(MarkupExtension me, IServiceProvider serviceProvider)
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at TronColdWallet.Dialogs.WalletCreationDialog.InitializeComponent() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml:line 1
+   at TronColdWallet.Dialogs.WalletCreationDialog..ctor() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml.cs:line 16
+   at TronColdWallet.Services.DialogService.<>c__DisplayClass13_0.<ShowWalletCreationDialogAsync>b__1() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Services\DialogService.cs:line 222
+2025-08-11 12:38:10.602 +01:00 [ERR] Failed to show wallet creation dialog
+System.Windows.Markup.XamlParseException: 'Provide value on 'System.Windows.StaticResourceExtension' threw an exception.' Line number '49' and line position '26'.
+ ---> System.Exception: Cannot find resource named 'TextBoxStyle'. Resource names are case sensitive.
+   at System.Windows.StaticResourceExtension.ProvideValueInternal(IServiceProvider serviceProvider, Boolean allowDeferredReference)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CallProvideValue(MarkupExtension me, IServiceProvider serviceProvider)
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at TronColdWallet.Dialogs.WalletCreationDialog.InitializeComponent() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml:line 1
+   at TronColdWallet.Dialogs.WalletCreationDialog..ctor() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml.cs:line 16
+   at TronColdWallet.Services.DialogService.<>c__DisplayClass13_0.<ShowWalletCreationDialogAsync>b__1() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Services\DialogService.cs:line 222
+2025-08-11 12:38:10.801 +01:00 [ERR] Failed to show wallet creation dialog
+System.Windows.Markup.XamlParseException: 'Provide value on 'System.Windows.StaticResourceExtension' threw an exception.' Line number '49' and line position '26'.
+ ---> System.Exception: Cannot find resource named 'TextBoxStyle'. Resource names are case sensitive.
+   at System.Windows.StaticResourceExtension.ProvideValueInternal(IServiceProvider serviceProvider, Boolean allowDeferredReference)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CallProvideValue(MarkupExtension me, IServiceProvider serviceProvider)
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at TronColdWallet.Dialogs.WalletCreationDialog.InitializeComponent() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml:line 1
+   at TronColdWallet.Dialogs.WalletCreationDialog..ctor() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml.cs:line 16
+   at TronColdWallet.Services.DialogService.<>c__DisplayClass13_0.<ShowWalletCreationDialogAsync>b__1() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Services\DialogService.cs:line 222
+2025-08-11 12:38:11.064 +01:00 [ERR] Failed to show wallet creation dialog
+System.Windows.Markup.XamlParseException: 'Provide value on 'System.Windows.StaticResourceExtension' threw an exception.' Line number '49' and line position '26'.
+ ---> System.Exception: Cannot find resource named 'TextBoxStyle'. Resource names are case sensitive.
+   at System.Windows.StaticResourceExtension.ProvideValueInternal(IServiceProvider serviceProvider, Boolean allowDeferredReference)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CallProvideValue(MarkupExtension me, IServiceProvider serviceProvider)
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at TronColdWallet.Dialogs.WalletCreationDialog.InitializeComponent() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml:line 1
+   at TronColdWallet.Dialogs.WalletCreationDialog..ctor() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml.cs:line 16
+   at TronColdWallet.Services.DialogService.<>c__DisplayClass13_0.<ShowWalletCreationDialogAsync>b__1() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Services\DialogService.cs:line 222
+2025-08-11 12:38:11.264 +01:00 [ERR] Failed to show wallet creation dialog
+System.Windows.Markup.XamlParseException: 'Provide value on 'System.Windows.StaticResourceExtension' threw an exception.' Line number '49' and line position '26'.
+ ---> System.Exception: Cannot find resource named 'TextBoxStyle'. Resource names are case sensitive.
+   at System.Windows.StaticResourceExtension.ProvideValueInternal(IServiceProvider serviceProvider, Boolean allowDeferredReference)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CallProvideValue(MarkupExtension me, IServiceProvider serviceProvider)
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at TronColdWallet.Dialogs.WalletCreationDialog.InitializeComponent() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml:line 1
+   at TronColdWallet.Dialogs.WalletCreationDialog..ctor() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml.cs:line 16
+   at TronColdWallet.Services.DialogService.<>c__DisplayClass13_0.<ShowWalletCreationDialogAsync>b__1() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Services\DialogService.cs:line 222
+2025-08-11 12:38:16.528 +01:00 [ERR] Failed to show wallet creation dialog
+System.Windows.Markup.XamlParseException: 'Provide value on 'System.Windows.StaticResourceExtension' threw an exception.' Line number '49' and line position '26'.
+ ---> System.Exception: Cannot find resource named 'TextBoxStyle'. Resource names are case sensitive.
+   at System.Windows.StaticResourceExtension.ProvideValueInternal(IServiceProvider serviceProvider, Boolean allowDeferredReference)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CallProvideValue(MarkupExtension me, IServiceProvider serviceProvider)
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at TronColdWallet.Dialogs.WalletCreationDialog.InitializeComponent() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml:line 1
+   at TronColdWallet.Dialogs.WalletCreationDialog..ctor() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml.cs:line 16
+   at TronColdWallet.Services.DialogService.<>c__DisplayClass13_0.<ShowWalletCreationDialogAsync>b__1() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Services\DialogService.cs:line 222
+2025-08-11 12:38:17.203 +01:00 [ERR] Failed to show wallet creation dialog
+System.Windows.Markup.XamlParseException: 'Provide value on 'System.Windows.StaticResourceExtension' threw an exception.' Line number '49' and line position '26'.
+ ---> System.Exception: Cannot find resource named 'TextBoxStyle'. Resource names are case sensitive.
+   at System.Windows.StaticResourceExtension.ProvideValueInternal(IServiceProvider serviceProvider, Boolean allowDeferredReference)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CallProvideValue(MarkupExtension me, IServiceProvider serviceProvider)
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at TronColdWallet.Dialogs.WalletCreationDialog.InitializeComponent() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml:line 1
+   at TronColdWallet.Dialogs.WalletCreationDialog..ctor() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml.cs:line 16
+   at TronColdWallet.Services.DialogService.<>c__DisplayClass13_0.<ShowWalletCreationDialogAsync>b__1() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Services\DialogService.cs:line 222
+2025-08-11 12:38:17.366 +01:00 [ERR] Failed to show wallet creation dialog
+System.Windows.Markup.XamlParseException: 'Provide value on 'System.Windows.StaticResourceExtension' threw an exception.' Line number '49' and line position '26'.
+ ---> System.Exception: Cannot find resource named 'TextBoxStyle'. Resource names are case sensitive.
+   at System.Windows.StaticResourceExtension.ProvideValueInternal(IServiceProvider serviceProvider, Boolean allowDeferredReference)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CallProvideValue(MarkupExtension me, IServiceProvider serviceProvider)
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at TronColdWallet.Dialogs.WalletCreationDialog.InitializeComponent() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml:line 1
+   at TronColdWallet.Dialogs.WalletCreationDialog..ctor() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml.cs:line 16
+   at TronColdWallet.Services.DialogService.<>c__DisplayClass13_0.<ShowWalletCreationDialogAsync>b__1() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Services\DialogService.cs:line 222
+2025-08-11 12:38:17.573 +01:00 [ERR] Failed to show wallet creation dialog
+System.Windows.Markup.XamlParseException: 'Provide value on 'System.Windows.StaticResourceExtension' threw an exception.' Line number '49' and line position '26'.
+ ---> System.Exception: Cannot find resource named 'TextBoxStyle'. Resource names are case sensitive.
+   at System.Windows.StaticResourceExtension.ProvideValueInternal(IServiceProvider serviceProvider, Boolean allowDeferredReference)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CallProvideValue(MarkupExtension me, IServiceProvider serviceProvider)
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at TronColdWallet.Dialogs.WalletCreationDialog.InitializeComponent() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml:line 1
+   at TronColdWallet.Dialogs.WalletCreationDialog..ctor() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml.cs:line 16
+   at TronColdWallet.Services.DialogService.<>c__DisplayClass13_0.<ShowWalletCreationDialogAsync>b__1() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Services\DialogService.cs:line 222
+2025-08-11 12:38:17.785 +01:00 [ERR] Failed to show wallet creation dialog
+System.Windows.Markup.XamlParseException: 'Provide value on 'System.Windows.StaticResourceExtension' threw an exception.' Line number '49' and line position '26'.
+ ---> System.Exception: Cannot find resource named 'TextBoxStyle'. Resource names are case sensitive.
+   at System.Windows.StaticResourceExtension.ProvideValueInternal(IServiceProvider serviceProvider, Boolean allowDeferredReference)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CallProvideValue(MarkupExtension me, IServiceProvider serviceProvider)
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at TronColdWallet.Dialogs.WalletCreationDialog.InitializeComponent() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml:line 1
+   at TronColdWallet.Dialogs.WalletCreationDialog..ctor() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml.cs:line 16
+   at TronColdWallet.Services.DialogService.<>c__DisplayClass13_0.<ShowWalletCreationDialogAsync>b__1() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Services\DialogService.cs:line 222
+2025-08-11 12:38:22.188 +01:00 [INF] Starting wallet creation process
+2025-08-11 12:38:22.192 +01:00 [ERR] Failed to show wallet creation dialog
+System.Windows.Markup.XamlParseException: 'Provide value on 'System.Windows.StaticResourceExtension' threw an exception.' Line number '49' and line position '26'.
+ ---> System.Exception: Cannot find resource named 'TextBoxStyle'. Resource names are case sensitive.
+   at System.Windows.StaticResourceExtension.ProvideValue(IServiceProvider serviceProvider)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CallProvideValue(MarkupExtension me, IServiceProvider serviceProvider)
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at TronColdWallet.Dialogs.WalletCreationDialog.InitializeComponent() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml:line 1
+   at TronColdWallet.Dialogs.WalletCreationDialog..ctor() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml.cs:line 16
+   at TronColdWallet.Services.DialogService.<>c__DisplayClass13_0.<ShowWalletCreationDialogAsync>b__1() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Services\DialogService.cs:line 222
+2025-08-11 12:49:12.617 +01:00 [INF] Initializing main window
+2025-08-11 12:49:12.774 +01:00 [INF] Navigated to wallet management
+2025-08-11 12:49:12.774 +01:00 [INF] Main window initialized successfully
+2025-08-11 13:41:47.650 +01:00 [ERR] Failed to show wallet creation dialog
+System.Windows.Markup.XamlParseException: 'Provide value on 'System.Windows.StaticResourceExtension' threw an exception.' Line number '49' and line position '26'.
+ ---> System.Exception: Cannot find resource named 'TextBoxStyle'. Resource names are case sensitive.
+   at System.Windows.StaticResourceExtension.ProvideValueInternal(IServiceProvider serviceProvider, Boolean allowDeferredReference)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CallProvideValue(MarkupExtension me, IServiceProvider serviceProvider)
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at TronColdWallet.Dialogs.WalletCreationDialog.InitializeComponent() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml:line 1
+   at TronColdWallet.Dialogs.WalletCreationDialog..ctor() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml.cs:line 16
+   at TronColdWallet.Services.DialogService.<>c__DisplayClass13_0.<ShowWalletCreationDialogAsync>b__1() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Services\DialogService.cs:line 222
+2025-08-11 13:41:48.433 +01:00 [ERR] Failed to show wallet creation dialog
+System.Windows.Markup.XamlParseException: 'Provide value on 'System.Windows.StaticResourceExtension' threw an exception.' Line number '49' and line position '26'.
+ ---> System.Exception: Cannot find resource named 'TextBoxStyle'. Resource names are case sensitive.
+   at System.Windows.StaticResourceExtension.ProvideValueInternal(IServiceProvider serviceProvider, Boolean allowDeferredReference)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CallProvideValue(MarkupExtension me, IServiceProvider serviceProvider)
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at TronColdWallet.Dialogs.WalletCreationDialog.InitializeComponent() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml:line 1
+   at TronColdWallet.Dialogs.WalletCreationDialog..ctor() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml.cs:line 16
+   at TronColdWallet.Services.DialogService.<>c__DisplayClass13_0.<ShowWalletCreationDialogAsync>b__1() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Services\DialogService.cs:line 222
+2025-08-11 13:41:48.626 +01:00 [ERR] Failed to show wallet creation dialog
+System.Windows.Markup.XamlParseException: 'Provide value on 'System.Windows.StaticResourceExtension' threw an exception.' Line number '49' and line position '26'.
+ ---> System.Exception: Cannot find resource named 'TextBoxStyle'. Resource names are case sensitive.
+   at System.Windows.StaticResourceExtension.ProvideValueInternal(IServiceProvider serviceProvider, Boolean allowDeferredReference)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CallProvideValue(MarkupExtension me, IServiceProvider serviceProvider)
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at TronColdWallet.Dialogs.WalletCreationDialog.InitializeComponent() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml:line 1
+   at TronColdWallet.Dialogs.WalletCreationDialog..ctor() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml.cs:line 16
+   at TronColdWallet.Services.DialogService.<>c__DisplayClass13_0.<ShowWalletCreationDialogAsync>b__1() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Services\DialogService.cs:line 222
+2025-08-11 13:41:48.807 +01:00 [ERR] Failed to show wallet creation dialog
+System.Windows.Markup.XamlParseException: 'Provide value on 'System.Windows.StaticResourceExtension' threw an exception.' Line number '49' and line position '26'.
+ ---> System.Exception: Cannot find resource named 'TextBoxStyle'. Resource names are case sensitive.
+   at System.Windows.StaticResourceExtension.ProvideValueInternal(IServiceProvider serviceProvider, Boolean allowDeferredReference)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CallProvideValue(MarkupExtension me, IServiceProvider serviceProvider)
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at TronColdWallet.Dialogs.WalletCreationDialog.InitializeComponent() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml:line 1
+   at TronColdWallet.Dialogs.WalletCreationDialog..ctor() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml.cs:line 16
+   at TronColdWallet.Services.DialogService.<>c__DisplayClass13_0.<ShowWalletCreationDialogAsync>b__1() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Services\DialogService.cs:line 222
+2025-08-11 13:41:51.118 +01:00 [ERR] Failed to show wallet creation dialog
+System.Windows.Markup.XamlParseException: 'Provide value on 'System.Windows.StaticResourceExtension' threw an exception.' Line number '49' and line position '26'.
+ ---> System.Exception: Cannot find resource named 'TextBoxStyle'. Resource names are case sensitive.
+   at System.Windows.StaticResourceExtension.ProvideValueInternal(IServiceProvider serviceProvider, Boolean allowDeferredReference)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CallProvideValue(MarkupExtension me, IServiceProvider serviceProvider)
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at TronColdWallet.Dialogs.WalletCreationDialog.InitializeComponent() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml:line 1
+   at TronColdWallet.Dialogs.WalletCreationDialog..ctor() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml.cs:line 16
+   at TronColdWallet.Services.DialogService.<>c__DisplayClass13_0.<ShowWalletCreationDialogAsync>b__1() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Services\DialogService.cs:line 222
+2025-08-11 13:41:51.288 +01:00 [ERR] Failed to show wallet creation dialog
+System.Windows.Markup.XamlParseException: 'Provide value on 'System.Windows.StaticResourceExtension' threw an exception.' Line number '49' and line position '26'.
+ ---> System.Exception: Cannot find resource named 'TextBoxStyle'. Resource names are case sensitive.
+   at System.Windows.StaticResourceExtension.ProvideValueInternal(IServiceProvider serviceProvider, Boolean allowDeferredReference)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CallProvideValue(MarkupExtension me, IServiceProvider serviceProvider)
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at TronColdWallet.Dialogs.WalletCreationDialog.InitializeComponent() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml:line 1
+   at TronColdWallet.Dialogs.WalletCreationDialog..ctor() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Dialogs\WalletCreationDialog.xaml.cs:line 16
+   at TronColdWallet.Services.DialogService.<>c__DisplayClass13_0.<ShowWalletCreationDialogAsync>b__1() in C:\Users\USER\Desktop\cold-wallet\src\TronColdWallet\Services\DialogService.cs:line 222

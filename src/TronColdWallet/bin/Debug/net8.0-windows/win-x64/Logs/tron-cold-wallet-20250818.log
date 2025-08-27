@@ -1,0 +1,21 @@
+2025-08-18 00:06:31.350 +01:00 [INF] Navigating to transactions
+2025-08-18 00:06:31.353 +01:00 [INF] Loaded 0 transactions
+2025-08-18 00:06:31.355 +01:00 [INF] Successfully navigated to transactions
+2025-08-18 00:06:31.373 +01:00 [INF] TransactionView Loaded
+2025-08-18 00:07:09.181 +01:00 [INF] Navigating to wallet management
+2025-08-18 00:07:09.184 +01:00 [INF] Successfully navigated to wallet management
+2025-08-18 00:07:09.189 +01:00 [INF] TransactionView Unloaded
+2025-08-18 00:07:20.230 +01:00 [INF] Navigating to transactions
+2025-08-18 00:07:20.231 +01:00 [INF] Loaded 0 transactions
+2025-08-18 00:07:20.233 +01:00 [INF] Successfully navigated to transactions
+2025-08-18 00:07:20.251 +01:00 [INF] TransactionView Loaded
+2025-08-18 00:09:56.607 +01:00 [INF] Creating "TRX" transaction for 1
+2025-08-18 00:09:56.610 +01:00 [INF] Creating TRX transaction to TDCGvypU1eM8PWurwLoYnpKfTTAkFVnqZH for 1 TRX
+2025-08-18 00:09:56.613 +01:00 [ERR] Failed to create TRX transaction
+System.ArgumentException: Cannot send to the same address
+   at TronColdWallet.Services.TransactionService.CreateTrxTransactionAsync(Wallet wallet, String toAddress, Decimal amount, String memo) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet\Services\TransactionService.cs:line 94
+2025-08-18 00:09:56.632 +01:00 [ERR] Failed to create transaction
+System.ArgumentException: Cannot send to the same address
+   at TronColdWallet.Services.TransactionService.CreateTrxTransactionAsync(Wallet wallet, String toAddress, Decimal amount, String memo) in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet\Services\TransactionService.cs:line 94
+   at TronColdWallet.ViewModels.TransactionViewModel.CreateTransaction() in C:\Users\user\Desktop\cd\cold-wallet\src\TronColdWallet\ViewModels\TransactionViewModel.cs:line 276
+2025-08-18 00:10:02.048 +01:00 [WRN] Error dialog shown: Transaction Creation Failed - Failed to create transaction: Cannot send to the same address

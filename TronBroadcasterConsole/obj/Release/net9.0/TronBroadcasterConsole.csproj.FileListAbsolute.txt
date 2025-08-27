@@ -1,0 +1,17 @@
+C:\Users\user\Desktop\cd\cold-wallet\TronBroadcasterConsole\bin\Release\net9.0\TronBroadcasterConsole.exe
+C:\Users\user\Desktop\cd\cold-wallet\TronBroadcasterConsole\bin\Release\net9.0\TronBroadcasterConsole.deps.json
+C:\Users\user\Desktop\cd\cold-wallet\TronBroadcasterConsole\bin\Release\net9.0\TronBroadcasterConsole.runtimeconfig.json
+C:\Users\user\Desktop\cd\cold-wallet\TronBroadcasterConsole\bin\Release\net9.0\TronBroadcasterConsole.dll
+C:\Users\user\Desktop\cd\cold-wallet\TronBroadcasterConsole\bin\Release\net9.0\TronBroadcasterConsole.pdb
+C:\Users\user\Desktop\cd\cold-wallet\TronBroadcasterConsole\bin\Release\net9.0\Newtonsoft.Json.dll
+C:\Users\user\Desktop\cd\cold-wallet\TronBroadcasterConsole\obj\Release\net9.0\TronBroadcasterConsole.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\cd\cold-wallet\TronBroadcasterConsole\obj\Release\net9.0\TronBroadcasterConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\cd\cold-wallet\TronBroadcasterConsole\obj\Release\net9.0\TronBroadcasterConsole.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\cd\cold-wallet\TronBroadcasterConsole\obj\Release\net9.0\TronBroadcasterConsole.AssemblyInfo.cs
+C:\Users\user\Desktop\cd\cold-wallet\TronBroadcasterConsole\obj\Release\net9.0\TronBroadcasterConsole.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\cd\cold-wallet\TronBroadcasterConsole\obj\Release\net9.0\TronBroa.AC0FAEAD.Up2Date
+C:\Users\user\Desktop\cd\cold-wallet\TronBroadcasterConsole\obj\Release\net9.0\TronBroadcasterConsole.dll
+C:\Users\user\Desktop\cd\cold-wallet\TronBroadcasterConsole\obj\Release\net9.0\refint\TronBroadcasterConsole.dll
+C:\Users\user\Desktop\cd\cold-wallet\TronBroadcasterConsole\obj\Release\net9.0\TronBroadcasterConsole.pdb
+C:\Users\user\Desktop\cd\cold-wallet\TronBroadcasterConsole\obj\Release\net9.0\TronBroadcasterConsole.genruntimeconfig.cache
+C:\Users\user\Desktop\cd\cold-wallet\TronBroadcasterConsole\obj\Release\net9.0\ref\TronBroadcasterConsole.dll
