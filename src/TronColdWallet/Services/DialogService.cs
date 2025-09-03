@@ -91,26 +91,25 @@ public class DialogService : IDialogService
 
     public async Task<PasswordInputResult> ShowPasswordInputAsync(string title, string message, bool isConfirmation = false)
     {
-        // For now, use a simple input dialog. In a full implementation, you would create a custom WPF dialog
         var result = new PasswordInputResult();
         
         await Task.Run(() =>
         {
             Application.Current.Dispatcher.Invoke(() =>
             {
-                // Simple implementation using InputBox-style dialog
-                var password = Microsoft.VisualBasic.Interaction.InputBox(message, title, "", -1, -1);
+                var dialog = new PasswordInputDialog(title, message, isConfirmation);
+                dialog.Owner = Application.Current.MainWindow;
                 
-                if (!string.IsNullOrEmpty(password))
+                var dialogResult = dialog.ShowDialog();
+                
+                if (dialogResult == true && dialog.Success)
                 {
                     result.Success = true;
-                    result.Password = password;
+                    result.Password = dialog.Password;
                     
                     if (isConfirmation)
                     {
-                        var confirmPassword = Microsoft.VisualBasic.Interaction.InputBox(
-                            "Confirm password:", title, "", -1, -1);
-                        result.ConfirmPassword = confirmPassword;
+                        result.ConfirmPassword = dialog.ConfirmPassword;
                     }
                 }
             });
@@ -128,12 +127,15 @@ public class DialogService : IDialogService
         {
             Application.Current.Dispatcher.Invoke(() =>
             {
-                var text = Microsoft.VisualBasic.Interaction.InputBox(message, title, defaultValue ?? "", -1, -1);
+                var dialog = new TextInputDialog(title, message, defaultValue ?? "");
+                dialog.Owner = Application.Current.MainWindow;
                 
-                if (!string.IsNullOrEmpty(text))
+                var dialogResult = dialog.ShowDialog();
+                
+                if (dialogResult == true && dialog.Success)
                 {
                     result.Success = true;
-                    result.Text = text;
+                    result.Text = dialog.InputText;
                 }
             });
         });
@@ -369,19 +371,22 @@ public class DialogService : IDialogService
                     "Choose transaction type:\nYes = USDT\nNo = TRX", 
                     "Create Transaction", MessageBoxButton.YesNo, MessageBoxImage.Question);
                 
-                var toAddress = Microsoft.VisualBasic.Interaction.InputBox(
-                    "Enter recipient address:", "Create Transaction", "", -1, -1);
+                var addressDialog = new TextInputDialog("Create Transaction", "Enter recipient address:");
+                addressDialog.Owner = Application.Current.MainWindow;
+                var addressResult = addressDialog.ShowDialog();
                 
-                if (!string.IsNullOrEmpty(toAddress))
+                if (addressResult == true && addressDialog.Success && !string.IsNullOrEmpty(addressDialog.InputText))
                 {
-                    var amountStr = Microsoft.VisualBasic.Interaction.InputBox(
-                        $"Enter amount ({(txType == MessageBoxResult.Yes ? "USDT" : "TRX")}):", 
-                        "Create Transaction", "", -1, -1);
+                    var amountDialog = new TextInputDialog("Create Transaction", 
+                        $"Enter amount ({(txType == MessageBoxResult.Yes ? "USDT" : "TRX")}):");
+                    amountDialog.Owner = Application.Current.MainWindow;
+                    var amountResult = amountDialog.ShowDialog();
                     
-                    if (decimal.TryParse(amountStr, out var amount) && amount > 0)
+                    if (amountResult == true && amountDialog.Success && 
+                        decimal.TryParse(amountDialog.InputText, out var amount) && amount > 0)
                     {
                         result.Success = true;
-                        result.ToAddress = toAddress;
+                        result.ToAddress = addressDialog.InputText;
                         result.Amount = amount;
                         result.TransactionType = txType == MessageBoxResult.Yes ? TransactionType.USDT : TransactionType.TRX;
                         result.FeeLimit = txType == MessageBoxResult.Yes ? 100m : 1m;

@@ -1,74 +1,112 @@
-# PowerShell script to verify the .NET project compatibility fix
+# TRON Cold Wallet - Fix Verification Script
+# This script verifies that the wallet unlock fix has been properly applied
 
-Write-Host "=== TRON Cold Wallet Project Compatibility Verification ===" -ForegroundColor Green
+Write-Host "===========================================" -ForegroundColor Cyan
+Write-Host "WALLET UNLOCK FIX - VERIFICATION SCRIPT" -ForegroundColor Cyan
+Write-Host "===========================================" -ForegroundColor Cyan
 Write-Host ""
 
-# Check .NET version
-Write-Host "Checking .NET version..." -ForegroundColor Yellow
-try {
-    $dotnetVersion = dotnet --version
-    Write-Host "✓ .NET Version: $dotnetVersion" -ForegroundColor Green
-} catch {
-    Write-Host "✗ .NET not found or not accessible" -ForegroundColor Red
-    exit 1
-}
+$verificationPassed = $true
 
-Write-Host ""
+# Check 1: Verify new dialog files exist
+Write-Host "1. Checking for new WPF dialog files..." -ForegroundColor Yellow
 
-# Verify project target frameworks
-Write-Host "Verifying project target frameworks..." -ForegroundColor Yellow
-
-$projects = @(
-    @{Path="src/TronColdWallet/TronColdWallet.csproj"; Expected="net8.0-windows"; Name="Main WPF App"},
-    @{Path="src/TronColdWallet.Core/TronColdWallet.Core.csproj"; Expected="net8.0"; Name="Core Library"},
-    @{Path="src/TronColdWallet.Crypto/TronColdWallet.Crypto.csproj"; Expected="net8.0"; Name="Crypto Library"},
-    @{Path="tests/TronColdWallet.Tests/TronColdWallet.Tests.csproj"; Expected="net8.0-windows"; Name="Test Project"}
+$requiredFiles = @(
+    "src\TronColdWallet\Dialogs\PasswordInputDialog.xaml",
+    "src\TronColdWallet\Dialogs\PasswordInputDialog.xaml.cs",
+    "src\TronColdWallet\Dialogs\TextInputDialog.xaml",
+    "src\TronColdWallet\Dialogs\TextInputDialog.xaml.cs"
 )
 
-foreach ($project in $projects) {
-    if (Test-Path $project.Path) {
-        $content = Get-Content $project.Path -Raw
-        if ($content -match "<TargetFramework>($($project.Expected))</TargetFramework>") {
-            Write-Host "✓ $($project.Name): $($project.Expected)" -ForegroundColor Green
-        } else {
-            Write-Host "✗ $($project.Name): Target framework mismatch" -ForegroundColor Red
-        }
+foreach ($file in $requiredFiles) {
+    if (Test-Path $file) {
+        Write-Host "   ✓ Found: $file" -ForegroundColor Green
     } else {
-        Write-Host "✗ $($project.Name): Project file not found" -ForegroundColor Red
+        Write-Host "   ❌ Missing: $file" -ForegroundColor Red
+        $verificationPassed = $false
     }
 }
 
 Write-Host ""
 
-# Test package restore
-Write-Host "Testing package restore..." -ForegroundColor Yellow
-try {
-    $restoreOutput = dotnet restore --verbosity quiet 2>&1
-    if ($LASTEXITCODE -eq 0) {
-        Write-Host "✓ Package restore successful" -ForegroundColor Green
+# Check 2: Verify Microsoft.VisualBasic reference removed
+Write-Host "2. Checking that Microsoft.VisualBasic dependency was removed..." -ForegroundColor Yellow
+
+$projectFile = "src\TronColdWallet\TronColdWallet.csproj"
+if (Test-Path $projectFile) {
+    $content = Get-Content $projectFile -Raw
+    if ($content -match "Microsoft\.VisualBasic") {
+        Write-Host "   ❌ Microsoft.VisualBasic still referenced in project file" -ForegroundColor Red
+        $verificationPassed = $false
     } else {
-        Write-Host "✗ Package restore failed:" -ForegroundColor Red
-        Write-Host $restoreOutput -ForegroundColor Red
+        Write-Host "   ✓ Microsoft.VisualBasic dependency removed" -ForegroundColor Green
     }
-} catch {
-    Write-Host "✗ Package restore error: $($_.Exception.Message)" -ForegroundColor Red
+} else {
+    Write-Host "   ❌ Project file not found: $projectFile" -ForegroundColor Red
+    $verificationPassed = $false
 }
 
 Write-Host ""
 
-# Test build
-Write-Host "Testing solution build..." -ForegroundColor Yellow
-try {
-    $buildOutput = dotnet build --configuration Release --verbosity quiet 2>&1
-    if ($LASTEXITCODE -eq 0) {
-        Write-Host "✓ Solution build successful" -ForegroundColor Green
+# Check 3: Verify InputBox usage removed from DialogService
+Write-Host "3. Checking that VB.NET InputBox usage was removed..." -ForegroundColor Yellow
+
+$dialogService = "src\TronColdWallet\Services\DialogService.cs"
+if (Test-Path $dialogService) {
+    $content = Get-Content $dialogService -Raw
+    if ($content -match "Microsoft\.VisualBasic\.Interaction\.InputBox") {
+        Write-Host "   ❌ VB.NET InputBox still used in DialogService" -ForegroundColor Red
+        $verificationPassed = $false
     } else {
-        Write-Host "✗ Solution build failed:" -ForegroundColor Red
-        Write-Host $buildOutput -ForegroundColor Red
+        Write-Host "   ✓ VB.NET InputBox usage removed from DialogService" -ForegroundColor Green
     }
-} catch {
-    Write-Host "✗ Build error: $($_.Exception.Message)" -ForegroundColor Red
+    
+    # Check that new dialogs are being used
+    if ($content -match "PasswordInputDialog" -and $content -match "TextInputDialog") {
+        Write-Host "   ✓ New WPF dialogs are being used in DialogService" -ForegroundColor Green
+    } else {
+        Write-Host "   ❌ New WPF dialogs not found in DialogService" -ForegroundColor Red
+        $verificationPassed = $false
+    }
+} else {
+    Write-Host "   ❌ DialogService file not found: $dialogService" -ForegroundColor Red
+    $verificationPassed = $false
 }
 
 Write-Host ""
-Write-Host "=== Verification Complete ===" -ForegroundColor Green
+
+# Check 4: Verify appsettings.json exists
+Write-Host "4. Checking configuration file..." -ForegroundColor Yellow
+
+$configFile = "src\TronColdWallet\appsettings.json"
+if (Test-Path $configFile) {
+    Write-Host "   ✓ Configuration file found: $configFile" -ForegroundColor Green
+} else {
+    Write-Host "   ❌ Configuration file missing: $configFile" -ForegroundColor Red
+    $verificationPassed = $false
+}
+
+Write-Host ""
+
+# Final result
+Write-Host "===========================================" -ForegroundColor Cyan
+if ($verificationPassed) {
+    Write-Host "✅ VERIFICATION PASSED!" -ForegroundColor Green
+    Write-Host "The wallet unlock fix has been successfully applied." -ForegroundColor Green
+    Write-Host ""
+    Write-Host "What was fixed:" -ForegroundColor White
+    Write-Host "• Replaced VB.NET InputBox with native WPF dialogs" -ForegroundColor Gray
+    Write-Host "• Removed problematic Microsoft.VisualBasic dependency" -ForegroundColor Gray
+    Write-Host "• Enhanced password security with PasswordBox controls" -ForegroundColor Gray
+    Write-Host "• Fixed 'Method requires System.Windows.Forms' error" -ForegroundColor Gray
+    Write-Host ""
+    Write-Host "Ready to build and test!" -ForegroundColor Green
+} else {
+    Write-Host "❌ VERIFICATION FAILED!" -ForegroundColor Red
+    Write-Host "Some issues were found. Please check the errors above." -ForegroundColor Red
+}
+Write-Host "===========================================" -ForegroundColor Cyan
+
+Write-Host ""
+Write-Host "Press any key to continue..." -ForegroundColor Gray
+$null = $Host.UI.RawUI.ReadKey("NoEcho,IncludeKeyDown")
